@@ -406,14 +406,40 @@ date,time,country,title,actual,forecast,previous,impact
 2026-11-20,00:30,Japan,Kern-CPI y/y (landesweit),2.2%,2.3%,2.1%,high
 2026-11-25,01:30,Australien,CPI y/y,4.9%,4.8%,4.3%,high
 2026-11-25,01:30,Australien,Trimmed-Mean-CPI y/y,3.8%,,3.6%,high
+2026-11-25,14:30,USA,Auftragseingänge langlebige Güter m/m,0.2%,,1.8%,medium
+2026-11-25,14:30,USA,BIP q/q (2. Schätzung Q3),4.3%,3.5%,3.4%,high
+2026-11-25,14:30,USA,Erstanträge auf Arbeitslosenhilfe,189K,202K,202K,medium
 2026-11-25,14:30,USA,Kern-PCE m/m,0.3%,0.3%,0.3%,medium
 2026-11-25,14:30,USA,Kern-PCE y/y,3.3%,3.2%,3.1%,high
+2026-11-25,14:30,USA,PCE y/y,3.8%,3.8%,3.7%,medium
+2026-11-25,14:30,USA,Persönliche Ausgaben m/m,0.3%,0.4%,0.6%,low
+2026-11-25,14:30,USA,Persönliche Einkommen m/m,0.7%,0.4%,0.3%,low
+2026-11-25,16:00,USA,Neubauverkäufe,701K,652K,614K,medium
+2026-11-26,08:00,Eurozone,Deutschland GfK-Konsumklima,-30.2,-29.9,-30.8,low
+2026-11-27,00:30,Japan,CPI y/y (Tokio),2.8%,,2.8%,medium
 2026-11-27,00:30,Japan,Kern-CPI y/y (Tokio),2.9%,3.0%,2.6%,medium
+2026-11-27,08:45,Eurozone,Frankreich BIP q/q (final Q3),-0.2%,-0.1%,0.0%,medium
+2026-11-27,08:45,Eurozone,Frankreich CPI y/y (vorläufig),2.9%,3.2%,3.4%,medium
+2026-11-27,08:45,Eurozone,Frankreich HVPI y/y (vorläufig),3.2%,3.6%,3.7%,high
+2026-11-27,09:00,Eurozone,Spanien CPI y/y (vorläufig),4.1%,4.6%,4.9%,medium
+2026-11-27,09:00,Eurozone,Spanien HVPI y/y (vorläufig),4.1%,4.7%,4.9%,high
+2026-11-27,09:55,Eurozone,Deutschland Arbeitslosenquote,6.4%,6.4%,6.4%,low
+2026-11-27,09:55,Eurozone,Deutschland Arbeitslosenänderung,9K,4K,4K,medium
+2026-11-27,11:00,Eurozone,Industrievertrauen,-5.1,-3.3,-3.6,low
+2026-11-27,11:00,Eurozone,Wirtschaftsvertrauen (ESI),95.8,97.2,96.5,medium
+2026-11-27,14:30,Kanada,Leistungsbilanz Q3,4.48 Mrd CAD,9.9 Mrd CAD,6.10 Mrd CAD,medium
+2026-11-27,14:30,USA,Großhandelslager m/m (vorläufig),0.9%,0.5%,0.7%,low
+2026-11-27,14:30,USA,Handelsbilanz Güter (vorläufig),-149.5 Mrd,-133.1 Mrd,-135.9 Mrd,medium
 2026-12-01,00:30,Japan,Arbeitslosenquote,,,,medium
 2026-12-01,11:00,Eurozone,CPI y/y (Schnellschätzung),,,,high
 2026-12-01,11:00,Eurozone,Kern-CPI y/y (Schnellschätzung),,,,high
+2026-12-01,16:00,USA,Bauausgaben m/m,,0.8%,,low
+2026-12-01,16:00,USA,ISM Manufacturing PMI,,55.2,55.5,high
 2026-12-02,11:00,Eurozone,Arbeitslosenquote,,,,medium
+2026-12-02,14:15,USA,ADP Beschäftigung,,80K,86K,medium
 2026-12-03,08:30,Schweiz,CPI m/m,,,,high
+2026-12-03,14:30,USA,Erstanträge auf Arbeitslosenhilfe,,193K,189K,medium
+2026-12-03,16:00,USA,ISM-Dienstleistungen PMI,,54.5,54.5,high
 2026-12-04,14:30,Kanada,Arbeitslosenquote,,,,high
 2026-12-04,14:30,Kanada,Beschäftigungsänderung,,,,high
 2026-12-04,14:30,USA,Arbeitslosenquote,,,,high
