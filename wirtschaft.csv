@@ -322,8 +322,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-10-09,14:30,Kanada,Arbeitslosenquote,6.5%,6.5%,6.4%,high
 2026-10-09,14:30,Kanada,Beschäftigungsänderung,-68.3K,6.1K,-41.7K,high
 2026-10-13,01:50,Japan,PPI y/y,6.8%,7.6%,7.6%,low
-2026-10-13,08:00,Eurozone,Deutschland HVPI y/y (final),3.3%,3.3%,2.9%,low
 2026-10-13,08:00,Eurozone,Deutschland CPI m/m (final),0.6%,0.6%,0.6%,low
+2026-10-13,08:00,Eurozone,Deutschland HVPI y/y (final),3.3%,3.3%,2.9%,low
 2026-10-13,12:00,USA,NFIB Small Business Index,97.9,98.1,98.7,low
 2026-10-14,14:30,USA,CPI m/m,0.6%,0.6%,0.4%,high
 2026-10-14,14:30,USA,CPI y/y,3.7%,3.6%,3.4%,high
@@ -332,19 +332,19 @@ date,time,country,title,actual,forecast,previous,impact
 2026-10-15,02:30,Australien,Arbeitslosenquote,4.7%,4.6%,4.6%,high
 2026-10-15,02:30,Australien,Beschäftigungsänderung,-39.3K,19.6K,39.5K,high
 2026-10-15,08:00,Großbritannien,BIP m/m,0.1%,-0.1%,0.4%,medium
-2026-10-15,14:30,USA,PPI m/m,1.3%,0.6%,0.4%,medium
 2026-10-15,14:30,USA,Einzelhandelsumsätze m/m,0.8%,0.3%,1.2%,medium
 2026-10-15,14:30,USA,Kern-Einzelhandelsumsätze m/m,0.9%,0.5%,1.4%,medium
+2026-10-15,14:30,USA,PPI m/m,1.3%,0.6%,0.4%,medium
 2026-10-16,11:00,Eurozone,CPI y/y (Endgültig),3.8%,3.8%,3.8%,medium
 2026-10-16,11:00,Eurozone,Kern-CPI y/y (Endgültig),2.5%,2.5%,2.5%,medium
 2026-10-19,14:30,Kanada,CPI m/m,0.1%,0.2%,-0.1%,high
-2026-10-19,14:30,Kanada,Median-CPI y/y,1.9%,2.0%,2.0%,medium
 2026-10-19,14:30,Kanada,CPI y/y,3.1%,3.2%,3.0%,high
+2026-10-19,14:30,Kanada,Median-CPI y/y,1.9%,2.0%,2.0%,medium
 2026-10-20,08:00,Großbritannien,Arbeitslosenquote,4.7%,4.9%,4.9%,high
 2026-10-20,08:00,Großbritannien,Durchschnittslöhne 3m/y,3.7%,3.8%,3.9%,high
+2026-10-21,08:00,Großbritannien,CPI m/m,0.4%,0.3%,0.5%,medium
 2026-10-21,08:00,Großbritannien,CPI y/y,3.5%,3.4%,3.1%,high
 2026-10-21,08:00,Großbritannien,Kern-CPI y/y,2.8%,2.7%,2.6%,high
-2026-10-21,08:00,Großbritannien,CPI m/m,0.4%,0.3%,0.5%,medium
 2026-10-21,23:45,Neuseeland,CPI q/q,0.7%,0.8%,1.5%,high
 2026-10-21,23:45,Neuseeland,CPI y/y,3.7%,3.8%,4.1%,high
 2026-10-22,14:30,USA,Erstanträge auf Arbeitslosenhilfe,194K,200K,199K,medium
@@ -358,8 +358,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-10-28,02:00,Neuseeland,RBNZ-Zinsentscheid,2.75%,3.00%,2.75%,high
 2026-10-28,14:45,Kanada,BoC-Zinsentscheid,2.50%,2.50%,2.25%,high
 2026-10-28,19:00,USA,Fed-Zinsentscheid (Obergrenze),4.00%,4.00%,4.00%,high
-2026-10-29,13:30,USA,Kern-PCE m/m,0.3%,0.3%,0.2%,medium
 2026-10-29,13:30,USA,BIP q/q (1. Schätzung Q3),3.4%,3.2%,2.2%,high
+2026-10-29,13:30,USA,Kern-PCE m/m,0.3%,0.3%,0.2%,medium
 2026-10-29,13:30,USA,Kern-PCE y/y,3.1%,3.1%,3.0%,medium
 2026-10-29,14:15,Eurozone,EZB-Zinsentscheid,2.65%,2.65%,2.65%,high
 2026-10-30,00:30,Japan,Arbeitslosenquote,,2.5%,2.5%,medium
@@ -387,28 +387,28 @@ date,time,country,title,actual,forecast,previous,impact
 2026-11-06,14:30,USA,Durchschn. Stundenlöhne m/m,0.4%,0.3%,0.3%,medium
 2026-11-06,14:30,USA,Non-Farm Payrolls,165K,65K,60K,high
 2026-11-10,14:30,USA,CPI m/m,0.4%,0.3%,0.6%,high
-2026-11-10,14:30,USA,CPI y/y,,3.9%,3.7%,high
 2026-11-10,14:30,USA,Kern-CPI m/m,0.3%,0.2%,0.3%,high
-2026-11-10,14:30,USA,Kern-CPI y/y,,2.8%,2.6%,high
 2026-11-12,08:00,Großbritannien,"BIP q/q (Q3, vorläufig)",0.7%,0.7%,0.5%,high
 2026-11-13,14:30,USA,PPI m/m,0.3%,0.4%,1.4%,medium
 2026-11-16,00:50,Japan,"BIP q/q (Q3, vorläufig)",-0.1%,0.3%,,medium
-2026-11-16,14:30,Kanada,Median-CPI y/y,,,,medium
 2026-11-16,14:30,Kanada,CPI y/y,3.1%,3.2%,3.1%,high
+2026-11-16,14:30,Kanada,Median-CPI y/y,2.0%,2.0%,2.0%,medium
 2026-11-17,03:00,Neuseeland,Inflationserwartungen (Q4),,,2.34%,medium
 2026-11-17,08:00,Großbritannien,Arbeitslosenquote,4.6%,4.7%,4.7%,high
 2026-11-17,08:00,Großbritannien,Durchschnittslöhne 3m/y,3.6%,,3.8%,high
-2026-11-18,01:30,Australien,Lohnpreisindex q/q,,,,medium
-2026-11-18,08:00,Großbritannien,Kern-CPI y/y,2.8%,2.8%,2.8%,high
+2026-11-18,01:30,Australien,Lohnpreisindex q/q,1.1%,1.0%,0.8%,medium
 2026-11-18,08:00,Großbritannien,CPI y/y,3.6%,,3.4%,high
-2026-11-18,14:30,USA,Baubeginne,,1.250M,1.221M,medium
-2026-11-18,14:30,USA,Baugenehmigungen,,1.375M,1.398M,medium
+2026-11-18,08:00,Großbritannien,Kern-CPI y/y,2.8%,2.8%,2.8%,high
+2026-11-18,14:30,USA,Baubeginne,1.309M,1.250M,1.221M,medium
+2026-11-18,14:30,USA,Baugenehmigungen,1.295M,1.375M,1.398M,medium
 2026-11-19,01:30,Australien,Arbeitslosenquote,4.9%,4.7%,4.7%,high
 2026-11-19,01:30,Australien,Beschäftigungsänderung,-43.5K,25.2K,-39.3K,high
-2026-11-20,00:30,Japan,Kern-CPI y/y (landesweit),,,,high
-2026-11-25,01:30,Australien,CPI y/y,,,,high
-2026-11-25,14:30,USA,Kern-PCE m/m,,,,medium
-2026-11-27,00:30,Japan,Kern-CPI y/y (Tokio),,,,medium
+2026-11-20,00:30,Japan,Kern-CPI y/y (landesweit),2.2%,2.3%,2.1%,high
+2026-11-25,01:30,Australien,CPI y/y,4.9%,4.8%,4.3%,high
+2026-11-25,01:30,Australien,Trimmed-Mean-CPI y/y,3.8%,,3.6%,high
+2026-11-25,14:30,USA,Kern-PCE m/m,0.3%,0.3%,0.3%,medium
+2026-11-25,14:30,USA,Kern-PCE y/y,3.3%,3.2%,3.1%,high
+2026-11-27,00:30,Japan,Kern-CPI y/y (Tokio),2.9%,3.0%,2.6%,medium
 2026-12-01,00:30,Japan,Arbeitslosenquote,,,,medium
 2026-12-01,11:00,Eurozone,CPI y/y (Schnellschätzung),,,,high
 2026-12-01,11:00,Eurozone,Kern-CPI y/y (Schnellschätzung),,,,high
@@ -428,3 +428,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-10,14:30,USA,CPI y/y,,,,high
 2026-12-10,14:30,USA,Kern-CPI m/m,,,,high
 2026-12-10,14:30,USA,Kern-CPI y/y,,,,high
+2026-12-16,08:00,Großbritannien,CPI y/y,,,,high
+2026-12-16,08:00,Großbritannien,Kern-CPI y/y,,,,high
+2026-12-17,13:00,Großbritannien,BoE-Zinsentscheid,,,,high
+2026-12-17,14:15,Eurozone,EZB-Zinsentscheid,,,,high
+2026-12-18,05:00,Japan,BoJ-Zinsentscheid,,,,high

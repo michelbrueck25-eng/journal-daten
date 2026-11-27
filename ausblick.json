@@ -1,209 +1,82 @@
 {
  "typ": "ausblick",
- "stand": "2026-11-19T14:45:00+01:00",
- "zusammenfassung": "Der australische Arbeitsmarktbericht hat die offene Frage entschieden, und zwar klar gegen eine antizyklische AUD-Position. Minus 43.500 Stellen gegen plus 25.000 erwartet, Arbeitslosenquote 4,9 statt 4,7 Prozent, hoechster Stand seit Ende 2021, Partizipationsquote gefallen. In zwei Monaten sind ueber 80.000 Stellen weggefallen. AUD/USD ist unter 0,6700 und unter das Zehnmonatstief der Vorwoche gefallen. Weitere RBA-Erhoehungen gelten als beendet; der Leitzins bleibt bei 4,85 Prozent, und weil die Inflation ueber 4 Prozent liegt, sind Senkungen zunaechst keine Option. Damit ist die Lage im AUD eindeutig: Das Positionierungsextrem mit einem Commercials-Index von 100 und einem Rekord-Short der Spekulanten von minus 152.000 Kontrakten ist keine Erschoepfung, sondern eine laufende Neubewertung. Es kam neue Information in dieselbe Richtung, und zwar deutlich. Kein Einstieg. Fuer die naechsten COT-Daten am Freitag ist zu erwarten, dass die Shortposition weiter gewachsen ist. Zum Vorabend: Das FOMC-Protokoll war klar falkenhaft, fast alle Teilnehmer halten weitere Erhoehungen fuer angemessen, ein Paar nannte fuer Dezember mehr als 25 Basispunkte. Die Zinsdifferenz laeuft damit auf beiden Seiten gegen den AUD. Neu nachgetragen: Die CBOT-Agrarmaerkte Mais, Weizen und Sojabohnen sind jetzt zum Stichtag 10.11. in den COT-Daten. Zur RBNZ gibt es erste Hinweise: Halt bei 2,75 Prozent am 28. Oktober in einer 4-zu-3-Abstimmung, straffere Politik weiter als wahrscheinlich bezeichnet, eine Erhoehung kurzfristig aber als sehr unwahrscheinlich. Das stammt bisher nur aus Trefferueberschriften, deshalb bleibt die Zinserwartung fuer den NZD noch leer. Beim Pfund bleibt die Beurteilung von Mittwoch: Kern-CPI 2,8 und Dienstleistungen 3,7 Prozent sprechen gegen eine BoE-Erhoehung im Dezember, eine belastbare neue Wahrscheinlichkeit liess sich bisher nicht belegen.",
+ "stand": "2026-11-27T06:45:00+01:00",
+ "zusammenfassung": "Erster Lauf nach einer Woche Pause, der Stand vom 19.11. war ueberholt. Zwei Dinge haben sich grundlegend geaendert. Erstens ist der australische CPI am 25.11. mit 4,9 Prozent und einer Trimmed Mean von 3,8 Prozent deutlich ueber der Erwartung hereingekommen. Damit ist die Lesart vom 19.11. nur halb richtig geblieben: der schwache Arbeitsmarkt verhindert weitere RBA-Erhoehungen, die hohe Inflation verhindert aber auch Senkungen. Der Markt preist fuer den 8.12. 0 zu 98 zu 2, die eingepreiste Senkungswahrscheinlichkeit ist nach dem CPI von 5,4 auf 1,3 Prozent gefallen. AUD/USD hat sein Einjahrestief von 0,6559 am Mittwoch hinter sich gelassen und steht bei 0,6638, der IWF hat den RBA-Kurs zusaetzlich gestuetzt. Das Positionierungsextrem beim AUD ist damit nicht mehr nur bestaetigte Neubewertung, aber auch keine Erschoepfung. Zweitens erhoehen jetzt praktisch alle: Fed 97 Prozent am 9.12., EZB 90 Prozent am 17.12., BoC 80 Prozent am 9.12., RBNZ 85 Prozent am 9.12., BoJ 75 Prozent am 18.12., BoE 78 Prozent am 17.12. Die SNB bleibt mit 28 Prozent und einem Leitzins von 0,00 Prozent die einzige Ausnahme, die RBA haelt. Daraus folgt die klarste Struktur der Woche: der Franken ist die Waehrung mit dem schlechtesten Carry von allen, und das trifft ihn sobald die Risikostimmung nicht gegen ihn arbeitet. Dazu kommt ein harter Oelimpuls. Brent steht bei 96,19 Dollar nach dem Treffer auf die Aramco-Raffinerie Jazan und den Angriffen in der Strasse von Hormus, erster Wochengewinn seit vier Wochen. Das hilft dem Kanadadollar doppelt, weil Macklem am 24.11. ausdruecklich vor Zweitrundeneffekten des Oelschocks gewarnt hat. Gegen alles spricht die Risikostimmung: der Nasdaq ist am 20.11. um 5,28 Prozent eingebrochen und hat die Jahresgewinne geloescht, der VIX schloss am 25.11. bei 28,29. Erholt hat sich das erst durch die Rueckkehr von Jensen Huang bei Nvidia am 23.11. mit 31 Prozent Kurssprung. Technologieaktien liegen weiter rund 20 Prozent unter ihren Hochs, das Rueckschlagrisiko bleibt also hoch und trifft zuerst AUD und NZD.",
  "paare": [
+  {
+   "paar": "EUR/CHF",
+   "richtung": "long",
+   "staerke": 7,
+   "horizont": "3 bis 8 Wochen",
+   "begruendung": "Die klarste Zinsstruktur, die diese Woche uebrig bleibt. Die EZB erhoeht am 17.12. mit 90 Prozent Wahrscheinlichkeit, das Protokoll vom 26.11. sagt ausdruecklich, dass viele Mitglieder schon im Oktober erhoehen wollten und weitere Straffung wahrscheinlich notwendig sei. Die SNB liegt bei 0,00 Prozent und der Dezember gilt mit 28 Prozent als Halten. Terminpraemienbereinigte Forwards preisen 3,0 Prozent Einlagesatz bis Mitte 2027. Beim COT steht CHF mit Index 0 unten (Stand 10.11.), EUR bei 94.",
+   "risiko": "Der Franken ist der Gewinner jeder Risk-off-Phase, und die laeuft nach dem KI-Ausverkauf weiter. VIX 28,29, Technologieaktien 20 Prozent unter den Hochs. Dazu belasten franzoesische Haushaltsrisiken und der ergebnislose EU-Gipfel den Euro. Die Schweizer Oktober-Inflation kam mit 1,5 Prozent ueber der Prognose, Direktoriumsmitglied Martin sprach von Zweitrundeneffekten. Ueber fuenf Sitzungen sind rund 61 Basispunkte SNB-Straffung eingepreist. Wenn die SNB frueher zieht als gedacht, faellt das Hauptargument weg."
+  },
   {
    "paar": "AUD/CHF",
    "richtung": "long",
    "staerke": 6,
    "horizont": "3 bis 8 Wochen",
-   "begruendung": "Größter COT-Abstand überhaupt: AUD 100 oben, CHF 0 unten (Differenz 100). Zinsabstand 4,85 gegen rund 0 Prozent spricht ebenfalls für die Basis. Gegenargument: Der Franken ist der Gewinner jeder Risk-off-Phase, und genau die läuft gerade. Deshalb nicht die volle Überzeugung.",
-   "risiko": "Arbeitsmarkt Oktober minus 43.500 Stellen und Arbeitslosenquote 4,9 Prozent, dazu ein falkenhaftes FOMC-Protokoll. Das Positionierungsextrem ist damit bestaetigte Neubewertung und keine Erschoepfung. Kein antizyklischer Einstieg, bis die Shortposition aufhoert zu wachsen."
+   "begruendung": "Groesster COT-Abstand im Feld: AUD 100 oben, CHF 0 unten (Stand 10.11.). Zinsabstand 4,85 gegen 0,00 Prozent. Der CPI vom 25.11. mit 4,9 Prozent hat die Senkungserwartung fuer die RBA von 5,4 auf 1,3 Prozent gedrueckt, der IWF stuetzt den Kurs ausdruecklich. AUD/USD hat das Einjahrestief von 0,6559 hinter sich gelassen.",
+   "risiko": "Doppeltes Risk-off-Risiko: der Franken gewinnt, der Australdollar verliert. Beim Nasdaq-Absturz am 20.11. war genau das zu sehen. Der australische Arbeitsmarkt bleibt schwach, minus 43.500 Stellen im Oktober und 4,9 Prozent Arbeitslosenquote, in zwei Monaten ueber 80.000 Stellen weg. Die RBA erhoeht nicht mehr, der Zinsabstand wird also nicht groesser. Die COT-Zahlen stammen vom 10.11. und sind zwei Wochen alt."
   },
   {
-   "paar": "EUR/CHF",
+   "paar": "CAD/CHF",
    "richtung": "long",
    "staerke": 6,
-   "horizont": "3 bis 8 Wochen",
-   "begruendung": "COT: EUR 94 oben, CHF 0 unten (Differenz 94). Das Paar bewegt sich ruhig, die SNB hält mit einer möglichen Erhöhung am 10.12. dagegen, die zu etwa 50 zu 50 eingepreist ist. Für einen antizyklischen Einstieg die Variante mit dem geringsten Tagesrisiko."
-  },
-  {
-   "paar": "AUD/JPY",
-   "richtung": "long",
-   "staerke": 5,
    "horizont": "2 bis 6 Wochen",
-   "begruendung": "COT: AUD 100, JPY 3 (Differenz 97), Zinsabstand 4,85 gegen 1,25 Prozent. Dagegen: Risk-off stützt den Yen, und über 160 in USD/JPY droht ein japanischer Eingriff. Die Positionierung ist exzellent, das Timing ist das Problem.",
-   "ob": {
-    "stand": "2026-11-19T10:31",
-    "checks": [
-     {
-      "t": "ok",
-      "text": "COT AUD 6M-Index 100 (Stand 10.11.2026): im passenden Extrembereich, JPY 3 bestätigt gegenläufig."
-     },
-     {
-      "t": "warn",
-      "text": "Termine in den nächsten 5 Tagen: 19.11. 01:30 Arbeitslosenquote, 19.11. 01:30 Beschäftigungsänderung, 20.11. 00:30 Kern-CPI y/y (landesweit)."
-     },
-     {
-      "t": "ok",
-      "text": "Weekly-Orderblock 105.211 bis 106.743, Qualität B (Bewegung 1.93 ATR, 0 Berührungen, 43 Wochen alt)."
-     },
-     {
-      "t": "ok",
-      "text": "Kurs 108.216 ist 0.7 Wochen-ATR von der Zone entfernt."
-     },
-     {
-      "t": "ok",
-      "text": "Daily-Orderblock in der Weekly-Zone: 105.211 bis 106.147, Qualität B. Kombi-Einstieg (30 % Weekly, 70 % Daily) möglich."
-     }
-    ],
-    "quelle": "Marktdaten 15.11.2026",
-    "ebene": "weekly",
-    "zone": [
-     105.211,
-     106.743
-    ],
-    "qualitaet": "B",
-    "alter_wochen": 43,
-    "beruehrungen": 0,
-    "bewegung_atr": 1.93,
-    "kurs": 108.216,
-    "kursstand": "2026-11-09",
-    "abstand_atr": 0.7,
-    "zone_t": 1768176000000,
-    "einstieg": 106.743,
-    "stopp": 105.0578,
-    "ziel1": 108.4282,
-    "ziel2": 110.1134,
-    "daily_ob": [
-     105.211,
-     106.147
-    ],
-    "daily_q": "B",
-    "status": "prüfen",
-    "richtung": "long"
-   },
-   "risiko": "Arbeitsmarkt Oktober minus 43.500 Stellen und Arbeitslosenquote 4,9 Prozent, dazu ein falkenhaftes FOMC-Protokoll. Das Positionierungsextrem ist damit bestaetigte Neubewertung und keine Erschoepfung. Kein antizyklischer Einstieg, bis die Shortposition aufhoert zu wachsen."
-  },
-  {
-   "paar": "AUD/USD",
-   "richtung": "long",
-   "staerke": 5,
-   "horizont": "3 bis 8 Wochen",
-   "begruendung": "COT: AUD 100 gegen Dollar-Index 20 (Stand 3.11.). Der Spekulanten-Short im AUD ist mit minus 151.753 ein Rekord, das ist Brennmaterial für eine Eindeckungsrallye. Dagegen: Der Kurs macht neue Jahrestiefs, die Fed erhöht im Dezember fast sicher, China-Daten enttäuschen. RSI 28 zeigt überverkauft, Unterstützung 0,6725.",
-   "risiko": "Arbeitsmarkt Oktober minus 43.500 Stellen und Arbeitslosenquote 4,9 Prozent, dazu ein falkenhaftes FOMC-Protokoll. Das Positionierungsextrem ist damit bestaetigte Neubewertung und keine Erschoepfung. Kein antizyklischer Einstieg, bis die Shortposition aufhoert zu wachsen."
-  },
-  {
-   "paar": "AUD/CAD",
-   "richtung": "long",
-   "staerke": 5,
-   "horizont": "3 bis 8 Wochen",
-   "begruendung": "COT: AUD 100, CAD 37 (Differenz 63). Zinsabstand 4,85 gegen 2,50 Prozent. Der fallende Ölpreis belastet den CAD zusätzlich, und Kanadas Inflation blieb im Oktober mit 3,1 Prozent unter der Erwartung. Beide Währungen leiden aber unter derselben Rohstoffschwäche, deshalb kein Extremwert.",
-   "ob": {
-    "stand": "2026-11-19T10:31",
-    "checks": [
-     {
-      "t": "ok",
-      "text": "COT AUD 6M-Index 100 (Stand 10.11.2026): im passenden Extrembereich, CAD 4 bestätigt gegenläufig."
-     },
-     {
-      "t": "warn",
-      "text": "Termine in den nächsten 5 Tagen: 19.11. 01:30 Arbeitslosenquote, 19.11. 01:30 Beschäftigungsänderung."
-     },
-     {
-      "t": "warn",
-      "text": "Weekly-Orderblock 0.94453 bis 0.95906, Qualität C (Bewegung 1.05 ATR, 1 Berührungen, 41 Wochen alt)."
-     },
-     {
-      "t": "ok",
-      "text": "Kurs 0.96682 ist 0.7 Wochen-ATR von der Zone entfernt."
-     },
-     {
-      "t": "ok",
-      "text": "Daily-Orderblock in der Weekly-Zone: 0.94546 bis 0.95097, Qualität C. Kombi-Einstieg (30 % Weekly, 70 % Daily) möglich."
-     }
-    ],
-    "quelle": "Marktdaten 15.11.2026",
-    "ebene": "weekly",
-    "zone": [
-     0.94453,
-     0.95906
-    ],
-    "qualitaet": "C",
-    "alter_wochen": 41,
-    "beruehrungen": 1,
-    "bewegung_atr": 1.05,
-    "kurs": 0.96682,
-    "kursstand": "2026-11-09",
-    "abstand_atr": 0.7,
-    "zone_t": 1769385600000,
-    "einstieg": 0.95906,
-    "stopp": 0.94308,
-    "ziel1": 0.97504,
-    "ziel2": 0.99103,
-    "daily_ob": [
-     0.94546,
-     0.95097
-    ],
-    "daily_q": "C",
-    "status": "prüfen",
-    "richtung": "long"
-   },
-   "risiko": "Arbeitsmarkt Oktober minus 43.500 Stellen und Arbeitslosenquote 4,9 Prozent, dazu ein falkenhaftes FOMC-Protokoll. Das Positionierungsextrem ist damit bestaetigte Neubewertung und keine Erschoepfung. Kein antizyklischer Einstieg, bis die Shortposition aufhoert zu wachsen."
-  },
-  {
-   "paar": "NZD/JPY",
-   "richtung": "long",
-   "staerke": 4,
-   "horizont": "2 bis 6 Wochen",
-   "begruendung": "COT: NZD 87, JPY 3 (Differenz 84). Der Carry läuft weiter für die Position. Dagegen: Das Paar steht bei 87,46 dicht über dem Jahrestief 87,23, Risk-off und Interventionsrisiko wirken beide gegen die Richtung. Von den JPY-Kreuzen das schwächere gegenüber AUD/JPY.",
-   "risiko": "NZD/USD auf dem tiefsten Stand seit 19 Monaten, dazu ein falkenhaftes FOMC-Protokoll. Kein Erschoepfungszeichen, solange neue Tiefs entstehen."
+   "begruendung": "Neu in der Liste. Die Bank of Canada erhoeht am 9.12. mit 80 Prozent Wahrscheinlichkeit, nachdem Macklem am 24.11. vor Zweitrundeneffekten des Oelschocks gewarnt hat. Brent steht bei 96,19 Dollar nahe dem Monatshoch, der Oelimpuls wirkt fuer den CAD doppelt, ueber die Handelsbilanz und ueber die Inflationserwartung. Kanadische Zweijahresrenditen zogen auf 3,268 Prozent an. Gegenueber dem Franken mit 0,00 Prozent ist das der zweitklarste Zinsabstand im Feld.",
+   "risiko": "Das OPEC-Plus-Treffen am 29.11. kann Angebot freigeben und den Oelimpuls binnen Tagen drehen. Ein Durchbruch in den Ukraine-Verhandlungen wuerde dasselbe tun. Beim COT fehlt eine frische Zahl, der Stand ist der 10.11. Risk-off stuetzt den Franken auch hier."
   },
   {
    "paar": "EUR/USD",
    "richtung": "long",
    "staerke": 4,
-   "horizont": "4 bis 10 Wochen",
-   "begruendung": "COT: EUR 94 gegen Dollar-Index 20. Der Spekulanten-Short im Euro liegt bei minus 136.396. Dagegen: Der Zinsabstand arbeitet klar gegen den Euro, die EZB steht bei 2,65 gegen 4,00 Prozent der Fed, und der Kurs ist unter 1,10 gefallen. Positionierung ja, Zinsrichtung nein.",
-   "ob": {
-    "stand": "2026-11-19T10:31",
-    "checks": [
-     {
-      "t": "ok",
-      "text": "COT EUR 6M-Index 90 (Stand 10.11.2026): im passenden Extrembereich, USD 36."
-     },
-     {
-      "t": "ok",
-      "text": "Weekly-Orderblock 1.08057 bis 1.09545, Qualität A (Bewegung 2.61 ATR, 0 Berührungen, 86 Wochen alt)."
-     },
-     {
-      "t": "ok",
-      "text": "Kurs 1.10213 ist 0.5 Wochen-ATR von der Zone entfernt."
-     },
-     {
-      "t": "warn",
-      "text": "Kein unmitigierter Daily-Orderblock innerhalb der Weekly-Zone: nach deiner Auswertung nicht einsteigen, bis einer entsteht (Daily-Bestätigung)."
-     }
-    ],
-    "quelle": "Marktdaten 15.11.2026",
-    "ebene": "weekly",
-    "zone": [
-     1.08057,
-     1.09545
-    ],
-    "qualitaet": "A",
-    "alter_wochen": 86,
-    "beruehrungen": 0,
-    "bewegung_atr": 2.61,
-    "kurs": 1.10213,
-    "kursstand": "2026-11-09",
-    "abstand_atr": 0.5,
-    "zone_t": 1742169600000,
-    "einstieg": 1.09545,
-    "stopp": 1.07908,
-    "ziel1": 1.11182,
-    "ziel2": 1.12819,
-    "status": "prüfen",
-    "richtung": "long"
-   }
+   "horizont": "3 bis 8 Wochen",
+   "begruendung": "Beide Notenbanken erhoehen, aber die EZB startet von 2,50 Prozent und hat mehr Weg vor sich als die Fed bei 3,75 bis 4,00 Prozent. Das falkenhafte Protokoll vom 26.11. hat die Bundrendite auf 3,266 Prozent gehoben. EUR/USD hat das Jahrestief von 1,0882 am Montag verteidigt und steht bei 1,0964.",
+   "risiko": "Der Dollar ist das Problem. Dollarindex 103,81 nahe dem 22-Monats-Hoch, plus 5,7 Prozent im Jahr, dritter Monatsgewinn in Folge. Kern-PCE 3,3 Prozent, Q3-BIP 4,3 Prozent, Erstantraege 189.000 und 97 Prozent fuer die Dezember-Erhoehung. Williams schliesst Schritte in Folge nicht aus, Waller nennt 50 Basispunkte. Dazu franzoesische Haushaltsrisiken und die neuen Section-301-Zoelle von 15 Prozent auf die EU. Niedrige Ueberzeugung, bis der Dollar dreht."
+  },
+  {
+   "paar": "AUD/JPY",
+   "richtung": "long",
+   "staerke": 3,
+   "horizont": "2 bis 6 Wochen",
+   "begruendung": "COT AUD 100 oben gegen JPY 3 unten (Stand 10.11.), Zinsabstand 4,85 gegen 1,25 Prozent.",
+   "risiko": "Deutlich herabgestuft. Die BoJ erhoeht am 18.12. mit 75 Prozent Wahrscheinlichkeit auf 1,50 Prozent, Tokio-Kern-CPI 2,9 Prozent und Sechzehnmonatshoch. USD/JPY steht bei 159,36 dicht unter der Interventionsmarke 160, Finanzministerin Katayama warnt vor einseitigen Bewegungen und verweist auf die Koordination mit Washington. Bei einer Intervention sind laut Quelle 300 bis 500 Pips in Stunden moeglich. Der Yen ist zusaetzlich der Risk-off-Gewinner. Drei Gruende gegen die Position."
+  },
+  {
+   "paar": "NZD/JPY",
+   "richtung": "long",
+   "staerke": 2,
+   "horizont": "2 bis 6 Wochen",
+   "begruendung": "COT NZD 87 oben gegen JPY 3 unten (Stand 10.11.). Die RBNZ erhoeht am 9.12. mit 85 Prozent Wahrscheinlichkeit, das neuseelaendische Konsumklima steht wieder ueber 100.",
+   "risiko": "Stark herabgestuft. Neuseeland hat seit dem 27.11. ein Parlament ohne Mehrheit, National mit ACT und NZ First fehlt ein Sitz, die sieben Sitze der Opportunity Party entscheiden, Neuauszaehlungsantraege laufen bis zum 2.12. Dazu dieselben JPY-Argumente wie bei AUD/JPY: BoJ-Erhoehung, Interventionszone, Risk-off-Gewinner. Der OCR liegt mit 2,75 Prozent nur 1,5 Punkte ueber dem japanischen Satz, der Abstand schmilzt. Kein Einstieg vor der Regierungsbildung."
   }
  ],
- "hinweis": "Keine Anlageberatung. Alle Effekte und Gewichtungen sind Schaetzungen. Die Kurse in dieser Einschaetzung stammen vom 19.11. 01:30; fuer den Tagesverlauf liessen sich keine belegten Zahlen finden. Die Kursdateien im Repo sind veraltet, Waehrungen 15.11. und Indizes Ende Oktober. Die RBA-Zinserwartung von 0/98/2 ist eine Schaetzung auf Basis der Berichtslage. Fuer BoE, RBNZ und BoC fehlen belegte Dezember-Wahrscheinlichkeiten. Im COT fehlen der Dollar-Index und die ICE-Maerkte Zucker, Kaffee und Baumwolle.",
+ "hinweis": "Keine Anlageberatung. Alle Effekte, Gewichtungen und Staerken sind Schaetzungen. Datenlage dieses Laufs: Die Routine lief vom 19. bis 26.11. nicht, dieser Lauf holt den Rueckstand bei Kalender, Lage und Zinserwartungen nach. WICHTIG: Die COT-Daten sind NICHT aktuell. cot.csv endet beim Stichtag 10.11., die Berichte zum 17.11. und 24.11. fehlen. Die CFTC-Abrufe scheiterten in diesem geplanten Lauf mit PROVENANCE_REQUIRED, weil ohne anwesenden Nutzer keine Freigabe erteilt werden kann. Alle COT-Indizes in dieser Einschaetzung tragen deshalb den Stand 10.11. und sind zwei bis drei Wochen alt. Der Bericht zum 24.11. erscheint ohnehin erst heute um 21:30. Die Kurse stammen vom 27.11. frueher Morgen aus Reuters-, piqmarkets- und TradingNews-Meldungen. Die Kursdateien im privaten Repo reichen bis zum 25.11. und sind damit wieder brauchbar, der Datenstand der Forward-Engine ist der 25.11. Offene Punkte aus dem Dauerauftrag sind erledigt: die BoE-Erwartung von 82 Prozent war zu hoch und steht jetzt belegt bei 78 Prozent, der RBNZ-Halt vom 28.10. bei 2,75 Prozent in einer 4-zu-3-Abstimmung ist ueber drei Quellen bestaetigt, und die BoC-Erwartung ist mit 80 Prozent erstmals eingetragen. Weiter offen: der Dollar-Index und die ICE-Maerkte Zucker, Kaffee und Baumwolle fehlen im COT, dafuer braucht es den Link https://www.cftc.gov/dea/futures/deanybtsf.htm vom Nutzer. Das BLS hat fuer Oktober 2026 keine CPI-Jahresraten veroeffentlicht, weil die Oktober-2025-Basis wegen der Haushaltssperre fehlt. Die beiden Kalenderzeilen dazu wurden entfernt, die Monatsraten 0,4 und 0,3 Prozent bleiben.",
  "ueberblick": [
   {
-   "datum": "2026-11-19",
-   "text": "Der australische Arbeitsmarkt hat die Frage des Tages beantwortet, und zwar gegen den AUD: minus 43.500 Stellen gegen plus 25.000 erwartet, Arbeitslosenquote 4,9 statt 4,7 Prozent und damit der hoechste Stand seit Ende 2021. In zwei Monaten sind ueber 80.000 Stellen weggefallen. AUD/USD faellt unter 0,6700. Weitere RBA-Erhoehungen gelten als beendet, der Leitzins bleibt bei 4,85 Prozent. Zusammen mit dem falkenhaften FOMC-Protokoll vom Vorabend laeuft die Zinsdifferenz weiter gegen den AUD. Nachtrag 10:30: Fuer die europaeische Sitzung liessen sich keine belastbaren Kurse belegen, die erreichbaren Berichte waren aus 2025 oder ohne Datum. Es bleibt beim Stand von 01:30 mit AUD/USD unter 0,6700. Neu zur RBNZ: Hinweise auf einen ueberraschenden Halt bei 2,75 Prozent am 28. Oktober in einer 4-zu-3-Abstimmung mit weiterhin straffender Neigung, noch unbestaetigt. Nachtrag 14:40: Auch die Kursdateien im Repo helfen nicht weiter, sie enden bei den Waehrungspaaren am 15.11. und bei Indizes und Rohstoffen Ende Oktober. Es bleibt deshalb beim Stand von 01:30. Inhaltlich unveraendert: Der AUD steht nach dem Arbeitsmarktbericht unter Druck, die Zinsdifferenz laeuft auf beiden Seiten gegen ihn."
+   "titel": "Freitag 27.11.: Tokio-Inflation auf Sechzehnmonatshoch, Oel nahe Monatshoch, Dollar flach",
+   "text": "Tokioter Kern-CPI 2,9 Prozent nach 2,6 Prozent, knapp unter der Prognose von 3,0 Prozent. Das stuetzt die BoJ-Erhoehung am 18.12. Brent 96,19 Dollar, Dollarindex 103,81 und damit auf Wochensicht unveraendert trotz des 22-Monats-Hochs von 104,53 am Montag. Neuseelands Endergebnis liefert ein Parlament ohne Mehrheit, National mit ACT und NZ First fehlt ein Sitz. Morgenkurse: EUR/USD 1,0964, USD/JPY 159,36, GBP/USD 1,3099, AUD/USD 0,6638, USD/CHF 0,8330 bis 0,8342, USD/CAD 1,4242, NZD/USD rund 0,5500."
+  },
+  {
+   "titel": "Donnerstag 26.11.: EZB-Protokoll falkenhaft, Raffinerieangriff treibt Oel, US-Markt geschlossen",
+   "text": "Das EZB-Protokoll zur Oktobersitzung zeigt, dass eine grosse Zahl der Mitglieder schon damals erhoehen wollte und es nur eine Frage des Timings war. Die Bundrendite stieg darauf auf 3,266 Prozent. Ein Projektil traf die Aramco-Raffinerie Jazan und stoppte Teile des Betriebs. Die Bank of Korea erhoehte auf 3,25 Prozent. BoJ-Mitglied Tamura forderte weitere Schritte Richtung neutral. Der USTR schlug am Vortag Section-301-Zoelle gegen 14 Handelspartner vor, bis 20 Prozent auf China und 15 Prozent auf EU und Japan."
+  },
+  {
+   "titel": "Mittwoch 25.11.: Kern-PCE 3,3 Prozent, australische Inflation springt, VIX ueber 30",
+   "text": "Der US-Kern-PCE kam mit 3,3 Prozent gegen 3,2 Prozent erwartet, das Q3-BIP wurde auf 4,3 Prozent annualisiert revidiert, die Erstantraege fielen auf ein Viermonatstief von 189.000. Danach standen 97 Prozent fuer die Fed-Erhoehung am 9.12. Der australische CPI sprang auf 4,9 Prozent, die Trimmed Mean auf 3,8 Prozent. Die Erholungsrally brach ab, der VIX schloss bei 28,29 nach Intraday ueber 30, der Kospi verlor 6,16 Prozent. Auffaellig war die gute Marktbreite mit Russell 2000 plus 0,71 Prozent."
+  },
+  {
+   "titel": "Dienstag 24.11.: Macklem warnt vor Zweitrundeneffekten und treibt den Kanadadollar",
+   "text": "Macklem sprach vor dem Economic Club of Canada von Zweitrundeneffekten des Oelschocks und raeumte ein, die Notenbank sei zu langsam gewesen. Der Kanadadollar legte bis zu 0,67 Prozent auf 1,4266 zu, der staerkste Intraday-Gewinn seit ueber drei Monaten. Die eingepreiste Erhoehungswahrscheinlichkeit fuer den 9.12. sprang von 63 auf 79 Prozent."
+  },
+  {
+   "titel": "Montag 23.11.: Huang kehrt zu Nvidia zurueck, Dollar auf 22-Monats-Hoch",
+   "text": "Nvidias Verwaltungsrat setzte Jensen Huang einstimmig wieder als CEO ein, die Aktie sprang 31 Prozent. Der Dollarindex erreichte 104,53 und damit den hoechsten Stand seit Maerz 2025, EUR/USD fiel auf das Jahrestief von 1,0882, GBP/USD auf ein 19-Monatstief von 1,3011. Fed-Vertreter Williams nannte die Inflation zu hoch und schloss Erhoehungen in aufeinanderfolgenden Sitzungen nicht aus."
+  },
+  {
+   "titel": "Freitag 20.11.: KI-Ausverkauf, Nasdaq minus 5,28 Prozent, Gold auf Zwoelfmonatstief",
+   "text": "Der Nasdaq verlor 5,28 Prozent auf 22.617,73 und loeschte die Jahresgewinne 2026, der S&P 500 fiel 3,7 Prozent, Nvidia rund 14 Prozent, Bitcoin unter 59.000 Dollar. Der Nikkei verlor auf Wochensicht 7,7 Prozent. Gold fiel in dieser Woche um 8,71 Prozent auf 3.543,60 Dollar und damit auf ein Zwoelfmonatstief, getrieben von Fed-Erwartungen, hoeheren Realrenditen und Zwangsliquidationen. Der landesweite japanische Kern-CPI kam mit 2,2 Prozent leicht unter der Prognose."
   },
   {
    "titel": "Mittwoch 18.11.: Nvidia liefert, Erholung in den Futures, Gold auf 14-Monats-Tief",
@@ -216,39 +89,32 @@
   {
    "titel": "Montag 16.11.: Dollar auf 19-Monats-Hoch, Japans BIP schrumpft",
    "text": "Der Dollar-Index steht bei 103,44, dem höchsten Stand seit April 2025, die zehnjährige US-Rendite bei 5,143 Prozent. Die Fed-Erhöhung am 9. Dezember ist mit 93,9 Prozent fast voll eingepreist. EUR/USD 1,1025, AUD/USD 0,6777, NZD/USD 0,5523, USD/JPY 159,69. Japans BIP fiel im dritten Quartal um 0,1 Prozent annualisiert statt der erwarteten plus 0,3, der Yen blieb trotzdem stabil, weil Interventionswarnung und BoJ-Erwartung dagegenhalten. Wichtig für deine neuen Limits: Die Spekulanten sind im AUD mit einem Rekord netto short (minus 129.457 zum 3.11.), im EUR mit minus 157.791 ebenfalls extrem. Solche Extreme sprechen eher für Eindeckungsrallyes als für weitere Schwäche, also eher Rückenwind für deine AUD/USD- und AUD/CAD-Limits. Heute 14:30 kanadischer CPI. Nachtrag 10:30: Heute um 18:00 spricht Fed-Chef Warsh. Schwache chinesische Daten belasten zusätzlich AUD und NZD, also genau deine Limit-Seite. Die Quelle sieht für heute einen bullischen Dollar und einen bärischen Euro. Nachtrag 14:40: Kanadas Inflation blieb im Oktober bei 3,1 Prozent statt der erwarteten 3,2, ohne Energie 2,0 Prozent. Leicht negativ für den CAD, das hilft deinen AUD/CAD- und NZD/CAD-Limits."
-  },
-  {
-   "titel": "Woche 16. bis 20.11.: Fed-Protokoll, UK-Daten, Australien-Arbeitsmarkt",
-   "text": "Die Woche entscheidet, ob die Dollar-Stärke hält. Montag kommt der kanadische CPI, Dienstag der britische Arbeitsmarkt (Quote erwartet 4,7 Prozent) und die US-Einzelhandelsumsätze, Mittwoch der britische CPI und am Abend das FOMC-Protokoll, Donnerstag der australische Arbeitsmarkt. Der Markt preist 75 bis 85 Prozent für eine Fed-Erhöhung im Dezember. Für deine AUD-Limits (AUD/JPY, AUD/NZD) ist der Donnerstag der Tag, davor sprechen am Dienstag RBA-Gouverneurin Bullock und das RBA-Protokoll. Beim NZD/JPY-Long bleibt die Marke 160 im Blick. Im Kalender habe ich den britischen Arbeitsmarkt vom Montag auf Dienstag korrigiert."
-  },
-  {
-   "titel": "Samstag 14.11.: Dollar mit bester Woche seit September, AUD am schwächsten",
-   "text": "Der Dollar-Index schloss bei 103,21 und damit 0,9 Prozent höher in der Woche. EUR/USD fiel auf 1,1053, den tiefsten Stand seit April 2025. Der Australische Dollar war mit minus 3,4 Prozent im Monat die schwächste G10-Währung und steht bei 0,6789. USD/JPY schloss bei 159,99. Treiber waren die Zinserhöhungserwartungen für die Fed: Die Zweijahresrendite stieg in der Woche um 34 Basispunkte auf 4,86 Prozent, rund 12 Prozent rechnen im Dezember sogar mit 50 Basispunkten. Für deine offenen Sachen heißt das: Der NZD/JPY-Long lebt vom Carry, aber über 160 sieht Monex den Auslöser für einen japanischen Eingriff. Die AUD-Limits (AUD/JPY, AUD/NZD) laufen gegen einen sehr schwachen Australier. Die COT-Daten für die Woche zum 10.11. sind auch am Samstagabend noch nicht da: Die CFTC-Seite nennt weiterhin den 3.11. als Stichtag. Im Journal steht deshalb weiter der 3.11."
-  },
-  {
-   "titel": "Freitag 13.11.: PPI etwas kühler, USD/JPY testet 160",
-   "text": "Die US-Erzeugerpreise stiegen im Oktober nur um 0,3 Prozent statt der erwarteten 0,4, die Jahresrate liegt mit 6,5 Prozent aber auf dem höchsten Stand seit November 2022. Der Dollar gab nur kurz nach (Index von 103,19 auf 103,09). USD/JPY hat am Donnerstag 160,30 erreicht und steht jetzt bei rund 159,89. Japans Finanzministerin Katayama kündigte eine angemessene Reaktion auf die scharfen einseitigen Bewegungen an, und das US-Finanzministerium hat im Sommer erstmals seit 1998 selbst Yen gekauft. Für deinen NZD/JPY-Long heißt das: Der Carry läuft weiter für dich, aber ein Eingriff würde das Kreuz sprunghaft drücken. Am Wochenende kommen die COT-Daten. Nachtrag 17:30: Katayama hat klargestellt, dass 160 kein offizieller Auslöser für einen Eingriff ist. Das Juli-Hoch, bei dem Japan und die USA gemeinsam eingriffen, lag bei 163,99. EUR/USD steht bei 1,1063, der Dollar-Index bei 103,15."
   }
  ],
  "countdown": [
   {
-   "zeit": "2026-11-19T14:30:00+01:00",
-   "titel": "USA: Philly-Fed-Index",
-   "wichtig": 0
-  },
-  {
-   "zeit": "2026-11-20T00:30:00+01:00",
-   "titel": "Japan: Kern-CPI",
+   "zeit": "2026-11-27T21:30:00+01:00",
+   "titel": "COT-Bericht zum 24.11.",
    "wichtig": 1
   },
   {
-   "zeit": "2026-11-20T01:15:00+01:00",
-   "titel": "China: PBoC-Zinsentscheid",
-   "wichtig": 0
+   "zeit": "2026-12-01T11:00:00+01:00",
+   "titel": "Eurozone: CPI-Schnellschaetzung",
+   "wichtig": 1
   },
   {
-   "zeit": "2026-11-20T21:30:00+01:00",
-   "titel": "COT-Bericht zum 17.11.",
+   "zeit": "2026-12-04T14:30:00+01:00",
+   "titel": "USA: Non-Farm Payrolls",
+   "wichtig": 1
+  },
+  {
+   "zeit": "2026-12-08T04:30:00+01:00",
+   "titel": "RBA-Zinsentscheid",
+   "wichtig": 1
+  },
+  {
+   "zeit": "2026-12-09T15:45:00+01:00",
+   "titel": "BoC-Zinsentscheid",
    "wichtig": 1
   },
   {
@@ -261,83 +127,70 @@
   {
    "paar": "AUD/USD",
    "richtung": "long",
-   "status": "Nach 19.11. prüfen",
-   "ab": "19.11. nach dem australischen Arbeitsmarkt (01:30 Uhr)",
+   "status": "Bedingung erfuellt, Einstieg moeglich",
+   "ab": "sofort",
    "staerke": 5,
-   "bedingung": "Arbeitslosenquote nicht schlechter als 4,7 Prozent und eine Tageskerze, die über 0,6800 schließt. Ohne diese Bestätigung kein Einstieg, der Trend zeigt weiter nach unten.",
-   "einstieg": "Weekly-Teil: Limit am Zonenrand 0.67669 (Zone 0.66643 bis 0.67669, Qualität A). Daily-Teil: Limit im Daily-Orderblock 0.66681 bis 0.67037 (Qualität B).",
-   "stopp": "0.66540, 10 % der Zonenhöhe jenseits des Zonenrands. Nicht nachziehen.",
-   "ziel": "Ziel 1: 0.68798 (1 R), Ziel 2: 0.69926 (2 R). Weekly-Teil zusätzlich laut Reiter KI Trades.",
+   "bedingung": "Die Bedingung vom 19.11. ist ueberholt. Der CPI vom 25.11. mit 4,9 Prozent hat die RBA-Senkungserwartung von 5,4 auf 1,3 Prozent gedrueckt und AUD/USD hat das Einjahrestief von 0,6559 hinter sich gelassen. Neue Bedingung: eine Tageskerze, die ueber 0,6660 schliesst, und keine neue Risk-off-Welle mit VIX ueber 30. Bei Bruch unter 0,6559 entfaellt das Setup.",
+   "einstieg": "Weekly-Teil: Limit am Zonenrand 0.65371 (Zone 0.64214 bis 0.65371, Qualität B). Daily-Teil erst, wenn ein Daily-Orderblock in der Zone entsteht.",
+   "stopp": "0.64098, 10 % der Zonenhöhe jenseits des Zonenrands. Nicht nachziehen.",
+   "ziel": "Ziel 1: 0.66644 (1 R), Ziel 2: 0.67916 (2 R). Weekly-Teil zusätzlich laut Reiter KI Trades.",
    "ob": {
-    "stand": "2026-11-19T10:31",
+    "stand": "2026-11-27T07:13",
     "checks": [
      {
       "t": "ok",
       "text": "COT AUD 6M-Index 100 (Stand 10.11.2026): im passenden Extrembereich, USD 36."
      },
      {
+      "t": "ok",
+      "text": "Weekly-Orderblock 0.64214 bis 0.65371, Qualität B (Bewegung 1.46 ATR, 0 Berührungen, 51 Wochen alt)."
+     },
+     {
+      "t": "ok",
+      "text": "Kurs 0.65842 ist 0.4 Wochen-ATR von der Zone entfernt."
+     },
+     {
       "t": "warn",
-      "text": "Termine in den nächsten 5 Tagen: 19.11. 01:30 Arbeitslosenquote, 19.11. 01:30 Beschäftigungsänderung."
-     },
-     {
-      "t": "ok",
-      "text": "Weekly-Orderblock 0.66643 bis 0.67669, Qualität A (Bewegung 3.35 ATR, 0 Berührungen, 44 Wochen alt)."
-     },
-     {
-      "t": "ok",
-      "text": "Kurs 0.67771 ist 0.1 Wochen-ATR von der Zone entfernt."
-     },
-     {
-      "t": "ok",
-      "text": "Daily-Orderblock in der Weekly-Zone: 0.66681 bis 0.67037, Qualität B. Kombi-Einstieg (30 % Weekly, 70 % Daily) möglich."
+      "text": "Kein unmitigierter Daily-Orderblock innerhalb der Weekly-Zone: nach deiner Auswertung nicht einsteigen, bis einer entsteht (Daily-Bestätigung)."
      }
     ],
     "quelle": "Marktdaten 15.11.2026",
     "ebene": "weekly",
     "zone": [
-     0.66643,
-     0.67669
+     0.64214,
+     0.65371
     ],
-    "qualitaet": "A",
-    "alter_wochen": 44,
+    "qualitaet": "B",
+    "alter_wochen": 51,
     "beruehrungen": 0,
-    "bewegung_atr": 3.35,
-    "kurs": 0.67771,
+    "bewegung_atr": 1.46,
+    "kurs": 0.65842,
     "kursstand": "2026-11-09",
-    "abstand_atr": 0.1,
-    "zone_t": 1767571200000,
-    "einstieg": 0.67669,
-    "stopp": 0.6654,
-    "ziel1": 0.68798,
-    "ziel2": 0.69926,
-    "daily_ob": [
-     0.66681,
-     0.67037
-    ],
-    "daily_q": "B",
+    "abstand_atr": 0.4,
+    "zone_t": 1763337600000,
+    "einstieg": 0.65371,
+    "stopp": 0.64098,
+    "ziel1": 0.66644,
+    "ziel2": 0.67916,
     "status": "prüfen"
    }
   },
   {
    "paar": "AUD/CHF",
    "richtung": "long",
-   "status": "Beobachten",
-   "ab": "sofort, Einstieg nur mit Bestätigung",
+   "status": "Einstieg moeglich",
+   "ab": "sofort",
    "staerke": 6,
-   "bedingung": "Erst wenn sich die Aktienmärkte stabilisieren (zum Beispiel ein ruhiger Tag nach den Nvidia-Zahlen) und eine Tageskerze über dem Hoch der Vorwoche schließt. Der Franken läuft sonst weiter als Fluchtwährung.",
+   "bedingung": "Zinsabstand 4,85 gegen 0,00 Prozent und der groesste COT-Abstand im Feld, allerdings mit Stand 10.11. Kein Einstieg an einem Tag mit VIX ueber 30, weil dann beide Seiten gegen die Position laufen.",
    "einstieg": "Weekly-Teil: Limit am Zonenrand 0.55963 (Zone 0.55508 bis 0.55963, Qualität B). Daily-Teil: Limit im Daily-Orderblock 0.55529 bis 0.55761 (Qualität B).",
    "stopp": "0.55463, 10 % der Zonenhöhe jenseits des Zonenrands. Nicht nachziehen.",
    "ziel": "Ziel 1: 0.56463 (1 R), Ziel 2: 0.56964 (2 R). Weekly-Teil zusätzlich laut Reiter KI Trades.",
    "ob": {
-    "stand": "2026-11-19T10:31",
+    "stand": "2026-11-27T07:13",
     "checks": [
      {
       "t": "ok",
       "text": "COT AUD 6M-Index 100 (Stand 10.11.2026): im passenden Extrembereich, CHF 0 bestätigt gegenläufig."
-     },
-     {
-      "t": "warn",
-      "text": "Termine in den nächsten 5 Tagen: 19.11. 01:30 Arbeitslosenquote, 19.11. 01:30 Beschäftigungsänderung."
      },
      {
       "t": "ok",
@@ -375,22 +228,26 @@
      0.55761
     ],
     "daily_q": "B",
-    "status": "prüfen"
+    "status": "valide"
    }
   },
   {
    "paar": "EUR/CHF",
    "richtung": "long",
-   "status": "Beobachten",
-   "ab": "vor dem 10.12. (SNB-Entscheid)",
-   "staerke": 6,
-   "bedingung": "Einstieg im unteren Drittel der Spanne der letzten vier Wochen mit Daily-Bestätigung. Vor dem SNB-Entscheid am 10.12. die Position eher klein halten, eine Erhöhung ist etwa 50 zu 50 eingepreist.",
+   "status": "Einstieg moeglich, bevorzugt",
+   "ab": "sofort",
+   "staerke": 7,
+   "bedingung": "Das EZB-Protokoll vom 26.11. hat die Dezember-Erhoehung auf 90 Prozent gehoben, die SNB haelt mit 28 Prozent. Bedingung bleibt: kein Einstieg nach einer SNB-Ueberraschung und nicht am Tag des EZB-Entscheids am 17.12.",
    "ob": {
-    "stand": "2026-11-19T10:31",
+    "stand": "2026-11-27T07:13",
     "checks": [
      {
       "t": "ok",
       "text": "COT EUR 6M-Index 90 (Stand 10.11.2026): im passenden Extrembereich, CHF 0 bestätigt gegenläufig."
+     },
+     {
+      "t": "warn",
+      "text": "Termine in den nächsten 5 Tagen: 01.12. 11:00 CPI y/y (Schnellschätzung), 01.12. 11:00 Kern-CPI y/y (Schnellschätzung)."
      },
      {
       "t": "bad",
@@ -404,23 +261,19 @@
   {
    "paar": "NZD/JPY",
    "richtung": "long",
-   "status": "Offen, Risiko beachten",
-   "ab": "läuft",
-   "staerke": 4,
-   "bedingung": "Die COT-Lage spricht weiter für die Position, aber das Jahrestief bei 87,23 liegt direkt darunter. Bei einem japanischen Eingriff ist mit einem Sprung von mehreren Prozent zu rechnen, deshalb den Stop nicht auf Lücke setzen und die Größe im Blick behalten.",
+   "status": "Ausgesetzt",
+   "ab": "nach der neuseelaendischen Regierungsbildung",
+   "staerke": 2,
+   "bedingung": "Kein Einstieg. Neuseeland hat seit dem 27.11. ein Parlament ohne Mehrheit, Neuauszaehlungsantraege laufen bis zum 2.12., die Listen-Abgeordneten werden am 3.12. erklaert. Dazu steht USD/JPY bei 159,36 dicht unter der Interventionsmarke 160 und die BoJ erhoeht am 18.12. mit 75 Prozent Wahrscheinlichkeit. Neu bewerten, wenn eine Regierung steht und USD/JPY unter 158 liegt.",
    "einstieg": "Weekly-Teil: Limit am Zonenrand 77.600 (Zone 75.860 bis 77.600, Qualität B). Daily-Teil: Limit im Daily-Orderblock 75.935 bis 76.540 (Qualität C).",
    "stopp": "75.686, 10 % der Zonenhöhe jenseits des Zonenrands. Nicht nachziehen.",
    "ziel": "Ziel 1: 79.514 (1 R), Ziel 2: 81.428 (2 R). Weekly-Teil zusätzlich laut Reiter KI Trades.",
    "ob": {
-    "stand": "2026-11-19T10:31",
+    "stand": "2026-11-27T07:13",
     "checks": [
      {
       "t": "ok",
       "text": "COT NZD 6M-Index 87 (Stand 10.11.2026): im passenden Extrembereich, JPY 3 bestätigt gegenläufig."
-     },
-     {
-      "t": "warn",
-      "text": "Termine in den nächsten 5 Tagen: 20.11. 00:30 Kern-CPI y/y (landesweit)."
      },
      {
       "t": "ok",
