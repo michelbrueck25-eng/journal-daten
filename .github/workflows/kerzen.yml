@@ -1,0 +1,30 @@
+name: Kerzen für Polaris
+on:
+  schedule:
+    - cron: '50 4,12,18 * * 1-5'
+    - cron: '50 18 * * 0'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  kerzen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kerzen holen
+        env:
+          TWELVEDATA_KEY: ${{ secrets.TWELVEDATA_KEY }}
+        run: python tools/kerzen.py
+      - name: Speichern
+        run: |
+          git config user.name "kerzen-bot"
+          git config user.email "kerzen-bot@users.noreply.github.com"
+          git add kerzen
+          git diff --cached --quiet && exit 0
+          git commit -m "Kerzen $(date -u +%Y-%m-%d\ %H:%M)"
+          git pull --rebase --autostash || true
+          git push
