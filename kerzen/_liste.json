@@ -1,0 +1,5 @@
+{
+  "hinweis": "Zusatzsymbole fuer tools/kerzen.py. Die 28 Devisen-Hauptpaare sowie XAU/USD, XAG/USD und WTI/USD holt das Skript ohnehin. Hier stehen nur Symbole, die der Chart in Polaris angefordert hat (Dokument trading/kerzen, Feld wunsch) und die noch fehlten.",
+  "stand": "2026-11-28",
+  "symbole": ["XCU/USD", "XPT/USD", "NG/USD"]
+}
