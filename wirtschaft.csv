@@ -443,6 +443,7 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-01,16:00,USA,Bauausgaben m/m,,0.8%,,low
 2026-12-01,16:00,USA,ISM Manufacturing PMI,,55.2,55.5,high
 2026-12-01,16:00,USA,JOLTS Stellenangebote,,,,medium
+2026-12-02,01:30,Australien,BIP q/q (Q3),,,,high
 2026-12-02,11:00,Eurozone,Arbeitslosenquote,,,,medium
 2026-12-02,14:15,USA,ADP Beschäftigung,,80K,86K,medium
 2026-12-03,08:30,Schweiz,CPI m/m,,,,high
@@ -465,6 +466,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-10,14:30,USA,CPI y/y,,,,high
 2026-12-10,14:30,USA,Kern-CPI m/m,,,,high
 2026-12-10,14:30,USA,Kern-CPI y/y,,,,high
+2026-12-15,08:00,Großbritannien,Arbeitslosenquote,,,,medium
+2026-12-15,08:00,Großbritannien,Durchschnittslöhne 3m/y,,,,medium
 2026-12-16,08:00,Großbritannien,CPI y/y,,,,high
 2026-12-16,08:00,Großbritannien,Kern-CPI y/y,,,,high
 2026-12-17,13:00,Großbritannien,BoE-Zinsentscheid,,,,high
