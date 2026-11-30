@@ -430,46 +430,66 @@ date,time,country,title,actual,forecast,previous,impact
 2026-11-27,14:30,Kanada,Leistungsbilanz Q3,4.48 Mrd CAD,9.9 Mrd CAD,6.10 Mrd CAD,medium
 2026-11-27,14:30,USA,Großhandelslager m/m (vorläufig),0.9%,0.5%,0.7%,low
 2026-11-27,14:30,USA,Handelsbilanz Güter (vorläufig),-149.5 Mrd,-133.1 Mrd,-135.9 Mrd,medium
+2026-11-30,00:50,Japan,Einzelhandelsumsatz y/y,3.6%,2.7%,2.3%,medium
+2026-11-30,00:50,Japan,Industrieproduktion m/m (vorläufig),-1.6%,2.2%,2.0%,medium
+2026-11-30,01:00,Neuseeland,ANZ Geschäftsvertrauen,57.0,,52.5,medium
+2026-11-30,02:30,China,NBS Dienstleistungs-PMI,49.7,49.6,49.7,medium
+2026-11-30,02:30,China,NBS Industrie-PMI,49.4,49.4,49.3,high
+2026-11-30,06:00,Japan,Baubeginne y/y,,-6.5%,-2.7%,low
+2026-11-30,08:00,Eurozone,Deutschland Einzelhandelsumsatz m/m,,1.6%,-2.0%,medium
+2026-11-30,08:00,Schweiz,BIP q/q (Q3),,,1.9%,medium
+2026-11-30,09:00,Schweiz,KOF-Konjunkturbarometer,,108.0,107.6,medium
+2026-11-30,10:30,Großbritannien,Hypothekengenehmigungen,,53K,53.4K,low
 2026-11-30,14:00,Eurozone,Deutschland CPI m/m (vorläufig),,,-0.1%,medium
 2026-11-30,14:00,Eurozone,Deutschland CPI y/y (vorläufig),,,2.8%,high
 2026-11-30,14:00,Eurozone,Deutschland HVPI y/y (vorläufig),,,2.9%,high
 2026-11-30,14:30,Kanada,BIP m/m (September),,-0.1%,0.0%,medium
 2026-11-30,14:30,Kanada,BIP q/q (annualisiert Q3),,1.3%,,high
-2026-11-30,15:45,USA,Chicago PMI,,,,medium
+2026-11-30,15:45,USA,Chicago PMI,,54.6,55.3,medium
 2026-11-30,16:30,USA,Dallas-Fed Herstellungsindex,,,,low
-2026-12-01,00:30,Japan,Arbeitslosenquote,,,,medium
+2026-12-01,00:30,Japan,Arbeitslosenquote,,2.4%,2.4%,medium
+2026-12-01,00:50,Japan,Investitionsausgaben q/q (Q3),,4.3%,1.6%,low
 2026-12-01,11:00,Eurozone,CPI y/y (Schnellschätzung),,3.9%,4.0%,high
-2026-12-01,11:00,Eurozone,Kern-CPI y/y (Schnellschätzung),,,,high
-2026-12-01,16:00,USA,Bauausgaben m/m,,0.8%,,low
+2026-12-01,11:00,Eurozone,Industrie-PMI (final),,52.9,52.9,medium
+2026-12-01,11:00,Eurozone,Kern-CPI y/y (Schnellschätzung),,2.7%,2.6%,high
+2026-12-01,16:00,USA,Bauausgaben m/m,,0.8%,-1.9%,low
 2026-12-01,16:00,USA,ISM Manufacturing PMI,,55.2,55.5,high
 2026-12-01,16:00,USA,JOLTS Stellenangebote,,,,medium
-2026-12-02,01:30,Australien,BIP q/q (Q3),,,,high
-2026-12-02,11:00,Eurozone,Arbeitslosenquote,,,,medium
+2026-12-02,01:30,Australien,BIP q/q (Q3),,0.5%,0.4%,high
+2026-12-02,08:30,Schweiz,CPI m/m,,-0.3%,0.2%,high
+2026-12-02,08:30,Schweiz,CPI y/y,,,1.5%,high
+2026-12-02,11:00,Eurozone,Arbeitslosenquote,,6.5%,6.5%,medium
 2026-12-02,14:15,USA,ADP Beschäftigung,,80K,86K,medium
-2026-12-03,08:30,Schweiz,CPI m/m,,,,high
+2026-12-03,11:00,Eurozone,Dienstleistungs-PMI (final),,51.2,51.2,medium
 2026-12-03,11:30,USA,Challenger Entlassungen,,,,low
 2026-12-03,14:30,USA,Erstanträge auf Arbeitslosenhilfe,,193K,189K,medium
-2026-12-03,16:00,USA,Auftragseingänge Industrie m/m,,,,low
+2026-12-03,16:00,USA,Auftragseingänge Industrie m/m,,0.5%,1.8%,low
 2026-12-03,16:00,USA,ISM-Dienstleistungen PMI,,54.5,54.5,high
-2026-12-04,14:30,Kanada,Arbeitslosenquote,,,,high
-2026-12-04,14:30,Kanada,Beschäftigungsänderung,,,,high
-2026-12-04,14:30,USA,Arbeitslosenquote,,,,high
-2026-12-04,14:30,USA,Durchschn. Stundenlöhne m/m,,,,medium
-2026-12-04,14:30,USA,Non-Farm Payrolls,,,,high
-2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),,,,medium
+2026-12-04,11:00,Eurozone,Einzelhandelsumsatz m/m,,0.4%,-0.7%,medium
+2026-12-04,14:30,Kanada,Arbeitslosenquote,,6.6%,6.7%,high
+2026-12-04,14:30,Kanada,Beschäftigungsänderung,,20.3K,-4.7K,high
+2026-12-04,14:30,USA,Arbeitslosenquote,,4.1%,4.1%,high
+2026-12-04,14:30,USA,Durchschn. Stundenlöhne m/m,,0.3%,0.4%,medium
+2026-12-04,14:30,USA,Non-Farm Payrolls,,90K,165K,high
+2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),,52.6,51.5,medium
+2026-12-08,00:50,Japan,BIP q/q (final Q3),,,0.4%,medium
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,,,,high
 2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,,,high
 2026-12-09,15:45,Kanada,BoC-Zinsentscheid,,,,high
 2026-12-09,20:00,USA,Fed-Zinsentscheid (Obergrenze),,,,high
 2026-12-10,09:30,Schweiz,SNB-Zinsentscheid,,,,high
-2026-12-10,14:30,USA,CPI m/m,,,,high
-2026-12-10,14:30,USA,CPI y/y,,,,high
-2026-12-10,14:30,USA,Kern-CPI m/m,,,,high
-2026-12-10,14:30,USA,Kern-CPI y/y,,,,high
+2026-12-10,14:30,USA,CPI m/m,,,0.4%,high
+2026-12-10,14:30,USA,CPI y/y,,3.9%,3.7%,high
+2026-12-10,14:30,USA,Kern-CPI m/m,,,0.3%,high
+2026-12-10,14:30,USA,Kern-CPI y/y,,2.7%,2.6%,high
 2026-12-15,08:00,Großbritannien,Arbeitslosenquote,,,,medium
 2026-12-15,08:00,Großbritannien,Durchschnittslöhne 3m/y,,,,medium
+2026-12-15,14:30,USA,PPI m/m,,,,medium
 2026-12-16,08:00,Großbritannien,CPI y/y,,,,high
 2026-12-16,08:00,Großbritannien,Kern-CPI y/y,,,,high
+2026-12-16,14:30,USA,Einzelhandelsumsätze m/m,,,,high
 2026-12-17,13:00,Großbritannien,BoE-Zinsentscheid,,,,high
 2026-12-17,14:15,Eurozone,EZB-Zinsentscheid,,,,high
 2026-12-18,05:00,Japan,BoJ-Zinsentscheid,,,,high
+2026-12-23,14:30,USA,BIP q/q (3. Schätzung Q3),,,4.3%,medium
+2026-12-23,14:30,USA,Kern-PCE y/y,,,3.3%,high
