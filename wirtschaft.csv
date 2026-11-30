@@ -435,16 +435,16 @@ date,time,country,title,actual,forecast,previous,impact
 2026-11-30,01:00,Neuseeland,ANZ Geschäftsvertrauen,57.0,,52.5,medium
 2026-11-30,02:30,China,NBS Dienstleistungs-PMI,49.7,49.6,49.7,medium
 2026-11-30,02:30,China,NBS Industrie-PMI,49.4,49.4,49.3,high
-2026-11-30,06:00,Japan,Baubeginne y/y,,-6.5%,-2.7%,low
-2026-11-30,08:00,Eurozone,Deutschland Einzelhandelsumsatz m/m,,1.6%,-2.0%,medium
-2026-11-30,08:00,Schweiz,BIP q/q (Q3),,,1.9%,medium
-2026-11-30,09:00,Schweiz,KOF-Konjunkturbarometer,,108.0,107.6,medium
-2026-11-30,10:30,Großbritannien,Hypothekengenehmigungen,,53K,53.4K,low
-2026-11-30,14:00,Eurozone,Deutschland CPI m/m (vorläufig),,,-0.1%,medium
-2026-11-30,14:00,Eurozone,Deutschland CPI y/y (vorläufig),,,2.8%,high
-2026-11-30,14:00,Eurozone,Deutschland HVPI y/y (vorläufig),,,2.9%,high
-2026-11-30,14:30,Kanada,BIP m/m (September),,-0.1%,0.0%,medium
-2026-11-30,14:30,Kanada,BIP q/q (annualisiert Q3),,1.3%,,high
+2026-11-30,06:00,Japan,Baubeginne y/y,-10.0%,-6.5%,-2.7%,low
+2026-11-30,08:00,Eurozone,Deutschland Einzelhandelsumsatz m/m,0.5%,1.6%,-1.8%,medium
+2026-11-30,08:00,Schweiz,BIP q/q (Q3),0.2%,,1.9%,medium
+2026-11-30,09:00,Schweiz,KOF-Konjunkturbarometer,106.1,108.0,107.6,medium
+2026-11-30,10:30,Großbritannien,Hypothekengenehmigungen,54.4K,53K,53.7K,low
+2026-11-30,14:00,Eurozone,Deutschland CPI m/m (vorläufig),-0.5%,,-0.1%,medium
+2026-11-30,14:00,Eurozone,Deutschland CPI y/y (vorläufig),2.6%,,2.8%,high
+2026-11-30,14:00,Eurozone,Deutschland HVPI y/y (vorläufig),2.7%,,2.9%,high
+2026-11-30,14:30,Kanada,BIP m/m (September),-0.3%,-0.1%,0.0%,medium
+2026-11-30,14:30,Kanada,BIP q/q (annualisiert Q3),2.2%,1.3%,,high
 2026-11-30,15:45,USA,Chicago PMI,,54.6,55.3,medium
 2026-11-30,16:30,USA,Dallas-Fed Herstellungsindex,,,,low
 2026-12-01,00:30,Japan,Arbeitslosenquote,,2.4%,2.4%,medium
