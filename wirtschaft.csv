@@ -455,9 +455,9 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-01,11:00,Eurozone,CPI y/y (Schnellschätzung),3.7%,3.9%,4.0%,high
 2026-12-01,11:00,Eurozone,Industrie-PMI (final),53.0,52.9,52.9,medium
 2026-12-01,11:00,Eurozone,Kern-CPI y/y (Schnellschätzung),2.4%,2.7%,2.6%,high
-2026-12-01,16:00,USA,Bauausgaben m/m,,0.8%,-1.9%,low
-2026-12-01,16:00,USA,ISM Manufacturing PMI,,55.2,55.5,high
-2026-12-01,16:00,USA,JOLTS Stellenangebote,,7.44 Mio,7.52 Mio,medium
+2026-12-01,16:00,USA,Bauausgaben m/m,1.7%,0.8%,-1.9%,low
+2026-12-01,16:00,USA,ISM Manufacturing PMI,55.4,55.0,55.5,high
+2026-12-01,16:00,USA,JOLTS Stellenangebote,7.74 Mio,7.44 Mio,7.52 Mio,medium
 2026-12-02,01:30,Australien,BIP q/q (Q3),,0.5%,0.4%,high
 2026-12-02,08:30,Schweiz,CPI m/m,,-0.3%,0.2%,high
 2026-12-02,08:30,Schweiz,CPI y/y,,,1.5%,high
