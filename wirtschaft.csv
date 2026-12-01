@@ -447,8 +447,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-11-30,14:30,Kanada,BIP q/q (annualisiert Q3),2.2%,1.3%,,high
 2026-11-30,15:45,USA,Chicago PMI,57.4,55.0,55.3,medium
 2026-11-30,16:30,USA,Dallas-Fed Herstellungsindex,6.8,10.2,13.4,low
-2026-12-01,00:30,Japan,Arbeitslosenquote,,2.4%,2.4%,medium
-2026-12-01,00:50,Japan,Investitionsausgaben q/q (Q3),,4.3%,1.6%,low
+2026-12-01,00:30,Japan,Arbeitslosenquote,2.4%,2.4%,2.4%,medium
+2026-12-01,00:50,Japan,Investitionsausgaben q/q (Q3),5.4%,4.3%,1.6%,low
 2026-12-01,11:00,Eurozone,CPI y/y (Schnellschätzung),,3.9%,4.0%,high
 2026-12-01,11:00,Eurozone,Industrie-PMI (final),,52.9,52.9,medium
 2026-12-01,11:00,Eurozone,Kern-CPI y/y (Schnellschätzung),,2.7%,2.6%,high
