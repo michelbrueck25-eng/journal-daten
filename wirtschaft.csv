@@ -460,10 +460,10 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-01,16:00,USA,JOLTS Stellenangebote,7.74 Mio,7.44 Mio,7.52 Mio,medium
 2026-12-02,01:30,Australien,BIP q/q (Q3),0.3%,0.5%,0.5%,high
 2026-12-02,01:30,Australien,BIP y/y (Q3),1.9%,2.1%,2.0%,high
-2026-12-02,08:30,Schweiz,CPI m/m,,-0.3%,0.2%,high
-2026-12-02,08:30,Schweiz,CPI y/y,,,1.5%,high
-2026-12-02,11:00,Eurozone,Arbeitslosenquote,,6.5%,6.5%,medium
-2026-12-02,14:15,USA,ADP Beschäftigung,,80K,86K,medium
+2026-12-02,08:30,Schweiz,CPI m/m,-0.3%,-0.3%,0.2%,high
+2026-12-02,08:30,Schweiz,CPI y/y,1.4%,,1.5%,high
+2026-12-02,11:00,Eurozone,Arbeitslosenquote,6.6%,6.5%,6.5%,medium
+2026-12-02,14:15,USA,ADP Beschäftigung,76K,80K,86K,medium
 2026-12-03,11:00,Eurozone,Dienstleistungs-PMI (final),,51.2,51.2,medium
 2026-12-03,11:30,USA,Challenger Entlassungen,,,,low
 2026-12-03,14:30,USA,Erstanträge auf Arbeitslosenhilfe,,193K,189K,medium
