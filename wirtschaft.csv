@@ -469,9 +469,10 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-03,01:30,Japan,Composite-PMI (final),51.7,,52.1,low
 2026-12-03,01:30,Japan,Dienstleistungs-PMI (final),50.9,50.5,51.7,medium
 2026-12-03,02:45,China,Caixin Dienstleistungs-PMI,51.4,,,medium
-2026-12-03,11:00,Eurozone,Dienstleistungs-PMI (final),,51.2,51.2,medium
-2026-12-03,11:30,USA,Challenger Entlassungen,,,,low
-2026-12-03,14:30,USA,Erstanträge auf Arbeitslosenhilfe,,193K,189K,medium
+2026-12-03,11:00,Eurozone,Composite-PMI (final),51.9,,51.7,medium
+2026-12-03,11:00,Eurozone,Dienstleistungs-PMI (final),51.4,51.2,51.2,medium
+2026-12-03,11:30,USA,Challenger Entlassungen,75.321K,,43.994K,low
+2026-12-03,14:30,USA,Erstanträge auf Arbeitslosenhilfe,181K,193K,189K,medium
 2026-12-03,16:00,USA,Auftragseingänge Industrie m/m,,0.5%,1.8%,low
 2026-12-03,16:00,USA,ISM-Dienstleistungen PMI,,54.5,54.5,high
 2026-12-04,11:00,Eurozone,Einzelhandelsumsatz m/m,,0.4%,-0.7%,medium
