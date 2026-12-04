@@ -481,7 +481,7 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-04,14:30,USA,Arbeitslosenquote,4.0%,4.1%,4.1%,high
 2026-12-04,14:30,USA,Durchschn. Stundenlöhne m/m,0.2%,0.3%,0.4%,medium
 2026-12-04,14:30,USA,Non-Farm Payrolls,-6K,90K,165K,high
-2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),,52.6,51.5,medium
+2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),55.7,52.6,51.5,medium
 2026-12-08,00:50,Japan,BIP q/q (final Q3),,,0.4%,medium
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,,,,high
 2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,,,high
