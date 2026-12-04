@@ -476,11 +476,14 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-03,16:00,USA,Auftragseingänge Industrie m/m,1.0%,0.4%,1.8%,low
 2026-12-03,16:00,USA,ISM-Dienstleistungen PMI,55.8,54.5,54.5,high
 2026-12-04,11:00,Eurozone,Einzelhandelsumsatz m/m,0.4%,0.4%,-0.7%,medium
+2026-12-04,11:00,Eurozone,Einzelhandelsumsatz y/y,0.1%,,0.4%,medium
 2026-12-04,14:30,Kanada,Arbeitslosenquote,6.4%,6.6%,6.7%,high
 2026-12-04,14:30,Kanada,Beschäftigungsänderung,23.9K,20.3K,-4.7K,high
 2026-12-04,14:30,USA,Arbeitslosenquote,4.0%,4.1%,4.1%,high
 2026-12-04,14:30,USA,Durchschn. Stundenlöhne m/m,0.2%,0.3%,0.4%,medium
 2026-12-04,14:30,USA,Non-Farm Payrolls,-6K,90K,165K,high
+2026-12-04,16:00,USA,Uni Michigan Inflationserwartung 1 Jahr (vorläufig),3.5%,,3.7%,medium
+2026-12-04,16:00,USA,Uni Michigan Inflationserwartung 5 bis 10 Jahre (vorläufig),3.2%,,3.3%,low
 2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),55.7,52.6,51.5,medium
 2026-12-08,00:50,Japan,BIP q/q (final Q3),,,0.4%,medium
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,,,,high
