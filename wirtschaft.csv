@@ -475,7 +475,7 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-03,14:30,USA,Erstanträge auf Arbeitslosenhilfe,181K,193K,189K,medium
 2026-12-03,16:00,USA,Auftragseingänge Industrie m/m,1.0%,0.4%,1.8%,low
 2026-12-03,16:00,USA,ISM-Dienstleistungen PMI,55.8,54.5,54.5,high
-2026-12-04,11:00,Eurozone,Einzelhandelsumsatz m/m,,0.4%,-0.7%,medium
+2026-12-04,11:00,Eurozone,Einzelhandelsumsatz m/m,0.4%,0.4%,-0.7%,medium
 2026-12-04,14:30,Kanada,Arbeitslosenquote,,6.6%,6.7%,high
 2026-12-04,14:30,Kanada,Beschäftigungsänderung,,20.3K,-4.7K,high
 2026-12-04,14:30,USA,Arbeitslosenquote,,4.1%,4.1%,high
