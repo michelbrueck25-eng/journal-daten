@@ -486,6 +486,9 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-04,16:00,USA,Uni Michigan Inflationserwartung 5 bis 10 Jahre (vorläufig),3.2%,,3.3%,low
 2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),55.7,52.6,51.5,medium
 2026-12-07,08:00,Eurozone,Deutschland Auftragseingang Industrie m/m,,,,medium
+2026-12-08,,Japan,Durchschnittliche Barbezuege y/y (Oktober),,,,medium
+2026-12-08,,Japan,Haushaltsausgaben y/y (Oktober),,,,medium
+2026-12-08,,Japan,Leistungsbilanz (Oktober),,,,low
 2026-12-08,00:50,Japan,BIP q/q (final Q3),,,0.4%,medium
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,,4.85%,4.85%,high
 2026-12-08,08:00,Eurozone,Deutschland Industrieproduktion m/m,,,,medium
@@ -495,6 +498,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-09,08:00,Eurozone,Deutschland Handelsbilanz,,,,low
 2026-12-09,15:45,Kanada,BoC-Zinsentscheid,,2.75%,2.50%,high
 2026-12-09,20:00,USA,Fed-Zinsentscheid (Obergrenze),,4.25%,4.00%,high
+2026-12-10,,Japan,Erzeugerpreise m/m,,,0.7%,low
+2026-12-10,,Japan,Erzeugerpreise y/y,,,7.1%,medium
 2026-12-10,08:00,Eurozone,Deutschland CPI y/y (final),,,2.6%,medium
 2026-12-10,09:30,Schweiz,SNB-Zinsentscheid,,0.00%,0.00%,high
 2026-12-10,14:30,USA,CPI m/m,,0.0%,0.4%,high
