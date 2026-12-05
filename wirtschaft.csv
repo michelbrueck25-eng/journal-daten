@@ -485,16 +485,24 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-04,16:00,USA,Uni Michigan Inflationserwartung 1 Jahr (vorläufig),3.5%,,3.7%,medium
 2026-12-04,16:00,USA,Uni Michigan Inflationserwartung 5 bis 10 Jahre (vorläufig),3.2%,,3.3%,low
 2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),55.7,52.6,51.5,medium
+2026-12-07,08:00,Eurozone,Deutschland Auftragseingang Industrie m/m,,,,medium
 2026-12-08,00:50,Japan,BIP q/q (final Q3),,,0.4%,medium
-2026-12-08,04:30,Australien,RBA-Zinsentscheid,,,,high
-2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,,,high
-2026-12-09,15:45,Kanada,BoC-Zinsentscheid,,,,high
-2026-12-09,20:00,USA,Fed-Zinsentscheid (Obergrenze),,,,high
-2026-12-10,09:30,Schweiz,SNB-Zinsentscheid,,,,high
-2026-12-10,14:30,USA,CPI m/m,,,0.4%,high
+2026-12-08,04:30,Australien,RBA-Zinsentscheid,,4.85%,4.85%,high
+2026-12-08,08:00,Eurozone,Deutschland Industrieproduktion m/m,,,,medium
+2026-12-08,14:30,USA,Handelsbilanz,,,-105.0 Mrd,low
+2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,3.00%,2.75%,high
+2026-12-09,03:30,China,CPI y/y,,0.5%,0.7%,medium
+2026-12-09,08:00,Eurozone,Deutschland Handelsbilanz,,,,low
+2026-12-09,15:45,Kanada,BoC-Zinsentscheid,,2.75%,2.50%,high
+2026-12-09,20:00,USA,Fed-Zinsentscheid (Obergrenze),,4.25%,4.00%,high
+2026-12-10,08:00,Eurozone,Deutschland CPI y/y (final),,,2.6%,medium
+2026-12-10,09:30,Schweiz,SNB-Zinsentscheid,,0.00%,0.00%,high
+2026-12-10,14:30,USA,CPI m/m,,0.0%,0.4%,high
 2026-12-10,14:30,USA,CPI y/y,,3.9%,3.7%,high
-2026-12-10,14:30,USA,Kern-CPI m/m,,,0.3%,high
-2026-12-10,14:30,USA,Kern-CPI y/y,,2.7%,2.6%,high
+2026-12-10,14:30,USA,Kern-CPI m/m,,0.2%,0.3%,high
+2026-12-10,14:30,USA,Kern-CPI y/y,,2.9%,2.6%,high
+2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),,0.1%,,high
+2026-12-11,08:45,Eurozone,Frankreich CPI y/y (final),,,,low
 2026-12-15,08:00,Großbritannien,Arbeitslosenquote,,,,medium
 2026-12-15,08:00,Großbritannien,Durchschnittslöhne 3m/y,,,,medium
 2026-12-15,14:30,USA,PPI m/m,,,,medium
