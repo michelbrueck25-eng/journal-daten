@@ -486,11 +486,11 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-04,16:00,USA,Uni Michigan Inflationserwartung 5 bis 10 Jahre (vorläufig),3.2%,,3.3%,low
 2026-12-04,16:00,USA,Uni Michigan Verbrauchervertrauen (vorläufig),55.7,52.6,51.5,medium
 2026-12-04,16:00,Kanada,Ivey PMI,55.8,58.0,58.3,medium
-2026-12-07,08:00,Eurozone,Deutschland Auftragseingang Industrie m/m,,,,medium
+2026-12-07,08:00,Eurozone,Deutschland Auftragseingang Industrie m/m,-3.1%,1.0%,4.9%,medium
 2026-12-07,10:15,Großbritannien,BoE Bailey Rede,,,,medium
-2026-12-07,10:30,Eurozone,Sentix Investorenvertrauen,,,,medium
-2026-12-07,11:00,Eurozone,BIP q/q (3. Schaetzung Q3),,0.4%,0.6%,medium
-2026-12-07,11:00,Eurozone,Beschäftigung q/q (Q3),,,,low
+2026-12-07,10:30,Eurozone,Sentix Investorenvertrauen,0.7,1.9,2.4,medium
+2026-12-07,11:00,Eurozone,BIP q/q (3. Schaetzung Q3),0.4%,0.4%,0.6%,medium
+2026-12-07,11:00,Eurozone,Beschäftigung q/q (Q3),0.0%,0.0%,0.1%,low
 2026-12-07,17:00,USA,NY-Fed Inflationserwartungen 1 Jahr,,,3.9%,medium
 2026-12-07,21:00,USA,Verbraucherkredit,,,,low
 2026-12-08,,Japan,Durchschnittliche Barbezuege y/y (Oktober),,,,medium
