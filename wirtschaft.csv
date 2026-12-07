@@ -530,8 +530,8 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-16,08:00,Großbritannien,CPI y/y,,,,high
 2026-12-16,08:00,Großbritannien,Kern-CPI y/y,,,,high
 2026-12-16,14:30,USA,Einzelhandelsumsätze m/m,,,,high
-2026-12-17,13:00,Großbritannien,BoE-Zinsentscheid,,,,high
-2026-12-17,14:15,Eurozone,EZB-Zinsentscheid,,,,high
-2026-12-18,05:00,Japan,BoJ-Zinsentscheid,,,,high
+2026-12-17,13:00,Großbritannien,BoE-Zinsentscheid,,4.25%,4.00%,high
+2026-12-17,14:15,Eurozone,EZB-Zinsentscheid,,2.75%,2.50%,high
+2026-12-18,05:00,Japan,BoJ-Zinsentscheid,,1.50%,1.25%,high
 2026-12-23,14:30,USA,BIP q/q (3. Schätzung Q3),,,4.3%,medium
 2026-12-23,14:30,USA,Kern-PCE y/y,,,3.3%,high
