@@ -493,13 +493,15 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-07,11:00,Eurozone,Beschäftigung q/q (Q3),0.0%,0.0%,0.1%,low
 2026-12-07,17:00,USA,NY-Fed Inflationserwartungen 1 Jahr,3.5%,,3.9%,medium
 2026-12-07,21:00,USA,Verbraucherkredit,,,,low
-2026-12-08,,Japan,Durchschnittliche Barbezuege y/y (Oktober),,,,medium
-2026-12-08,,Japan,Haushaltsausgaben y/y (Oktober),,,,medium
+2026-12-08,,Japan,Durchschnittliche Barbezuege y/y (Oktober),3.6%,,,medium
+2026-12-08,,Japan,Haushaltsausgaben y/y (Oktober),-1.4%,,,medium
 2026-12-08,,Japan,Leistungsbilanz (Oktober),,,,low
-2026-12-08,,China,Handelsbilanz,,,,medium
-2026-12-08,,China,Exporte y/y,,30%,,medium
-2026-12-08,00:50,Japan,BIP q/q (final Q3),,0.0%,0.4%,medium
-2026-12-08,04:30,Australien,RBA-Zinsentscheid,,4.85%,4.85%,high
+2026-12-08,,China,Handelsbilanz,117.54 Mrd USD,,,medium
+2026-12-08,,China,Exporte y/y,30.2%,30%,,medium
+2026-12-08,,Japan,Reallöhne y/y (Oktober),0.9%,,1.0%,medium
+2026-12-08,,China,Importe y/y,41.8%,,,medium
+2026-12-08,00:50,Japan,BIP q/q (final Q3),-0.2%,0.0%,0.4%,medium
+2026-12-08,04:30,Australien,RBA-Zinsentscheid,4.85%,4.85%,4.85%,high
 2026-12-08,08:00,Eurozone,Deutschland Industrieproduktion m/m,,-0.2%,,medium
 2026-12-08,14:15,USA,ADP Beschäftigung (wöchentlich),,,,medium
 2026-12-08,14:30,USA,Handelsbilanz,,,-105.0 Mrd,low
