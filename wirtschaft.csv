@@ -496,17 +496,18 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-08,,Japan,Durchschnittliche Barbezuege y/y (Oktober),3.6%,,,medium
 2026-12-08,,Japan,Haushaltsausgaben y/y (Oktober),-1.4%,,,medium
 2026-12-08,,Japan,Leistungsbilanz (Oktober),,,,low
-2026-12-08,,China,Handelsbilanz,117.54 Mrd USD,,,medium
+2026-12-08,,China,Handelsbilanz,117.54 Mrd USD,122.0 Mrd USD,,medium
 2026-12-08,,China,Exporte y/y,30.2%,30%,,medium
 2026-12-08,,Japan,Reallöhne y/y (Oktober),0.9%,,1.0%,medium
 2026-12-08,,China,Importe y/y,41.8%,,,medium
+2026-12-08,,Japan,Haushaltsausgaben m/m (Oktober),1.9%,0.5%,,low
 2026-12-08,00:50,Japan,BIP q/q (final Q3),-0.2%,0.0%,0.4%,medium
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,4.85%,4.85%,4.85%,high
 2026-12-08,08:00,Eurozone,Deutschland Industrieproduktion m/m,-2.8%,-0.1%,0.7%,medium
 2026-12-08,14:15,USA,ADP Beschäftigung (wöchentlich),,,,medium
 2026-12-08,14:30,USA,Handelsbilanz,-120.3 Mrd,-119.3 Mrd,-104.5 Mrd,medium
-2026-12-08,14:30,USA,Produktivität q/q (final Q3),,3.6%,,low
-2026-12-08,14:30,USA,Lohnstückkosten q/q (final Q3),,-0.7%,,low
+2026-12-08,14:30,USA,Produktivität q/q (final Q3),4.9%,4.5%,3.6%,low
+2026-12-08,14:30,USA,Lohnstückkosten q/q (final Q3),-2.0%,-0.7%,-0.7%,low
 2026-12-08,18:00,USA,EIA Kurzfristiger Energieausblick (STEO),,,,low
 2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,3.00%,2.75%,high
 2026-12-09,03:30,China,CPI y/y,,0.5%,0.7%,medium
