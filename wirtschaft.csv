@@ -504,7 +504,9 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,4.85%,4.85%,4.85%,high
 2026-12-08,08:00,Eurozone,Deutschland Industrieproduktion m/m,-2.8%,-0.1%,0.7%,medium
 2026-12-08,14:15,USA,ADP Beschäftigung (wöchentlich),,,,medium
-2026-12-08,14:30,USA,Handelsbilanz,,,-105.0 Mrd,low
+2026-12-08,14:30,USA,Handelsbilanz,-120.3 Mrd,-119.3 Mrd,-104.5 Mrd,medium
+2026-12-08,14:30,USA,Produktivität q/q (final Q3),,3.6%,,low
+2026-12-08,14:30,USA,Lohnstückkosten q/q (final Q3),,-0.7%,,low
 2026-12-08,18:00,USA,EIA Kurzfristiger Energieausblick (STEO),,,,low
 2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,3.00%,2.75%,high
 2026-12-09,03:30,China,CPI y/y,,0.5%,0.7%,medium
