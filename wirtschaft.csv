@@ -510,11 +510,18 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-08,14:30,USA,Produktivität q/q (final Q3),4.9%,4.5%,3.6%,low
 2026-12-08,14:30,USA,Lohnstückkosten q/q (final Q3),-2.0%,-0.7%,-0.7%,low
 2026-12-08,18:00,USA,EIA Kurzfristiger Energieausblick (STEO),,,,low
+2026-12-09,,Japan,Werkzeugmaschinenaufträge y/y,46.2%,,42.5%,low
+2026-12-09,,Japan,Reuters Tankan Index Grossindustrie,23,,27,medium
 2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,3.00%,3.00%,2.75%,high
 2026-12-09,03:30,China,CPI y/y,0.6%,0.6%,0.7%,medium
 2026-12-09,03:30,China,PPI y/y,5.3%,5.2%,5.7%,medium
-2026-12-09,08:00,Eurozone,Deutschland Handelsbilanz,,,,low
+2026-12-09,03:30,China,CPI m/m,-0.2%,-0.2%,0.0%,low
+2026-12-09,08:00,Eurozone,Deutschland Handelsbilanz,11.9 Mrd,16.4 Mrd,15.6 Mrd,medium
+2026-12-09,08:00,Eurozone,Deutschland Exporte m/m,-2.1%,-0.1%,2.0%,medium
+2026-12-09,08:00,Eurozone,Deutschland Importe m/m,0.4%,-0.4%,4.2%,low
 2026-12-09,15:45,Kanada,BoC-Zinsentscheid,,2.75%,2.50%,high
+2026-12-09,16:00,USA,Großhandelsumsätze m/m,,2.4%,2.8%,low
+2026-12-09,16:00,USA,Großhandelslager m/m,,0.9%,0.8%,low
 2026-12-09,16:30,USA,Rohoellagerbestaende (EIA),,,,medium
 2026-12-09,20:00,USA,Fed-Zinsentscheid (Obergrenze),,4.25%,4.00%,high
 2026-12-10,,Japan,Erzeugerpreise m/m,,0.3%,0.7%,low
