@@ -504,20 +504,21 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-08,00:50,Japan,BIP q/q (final Q3),-0.2%,0.0%,0.4%,medium
 2026-12-08,04:30,Australien,RBA-Zinsentscheid,4.85%,4.85%,4.85%,high
 2026-12-08,08:00,Eurozone,Deutschland Industrieproduktion m/m,-2.8%,-0.1%,0.7%,medium
+2026-12-08,12:00,USA,NFIB Kleinunternehmer-Index,95.2,,,low
 2026-12-08,14:15,USA,ADP Beschäftigung (wöchentlich),,,,medium
 2026-12-08,14:30,USA,Handelsbilanz,-120.3 Mrd,-119.3 Mrd,-104.5 Mrd,medium
 2026-12-08,14:30,USA,Produktivität q/q (final Q3),4.9%,4.5%,3.6%,low
 2026-12-08,14:30,USA,Lohnstückkosten q/q (final Q3),-2.0%,-0.7%,-0.7%,low
 2026-12-08,18:00,USA,EIA Kurzfristiger Energieausblick (STEO),,,,low
-2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,,3.00%,2.75%,high
-2026-12-09,03:30,China,CPI y/y,,0.5%,0.7%,medium
-2026-12-09,03:30,China,PPI y/y,,,,medium
+2026-12-09,02:00,Neuseeland,RBNZ-Zinsentscheid,3.00%,3.00%,2.75%,high
+2026-12-09,03:30,China,CPI y/y,0.6%,0.6%,0.7%,medium
+2026-12-09,03:30,China,PPI y/y,5.3%,5.2%,5.7%,medium
 2026-12-09,08:00,Eurozone,Deutschland Handelsbilanz,,,,low
 2026-12-09,15:45,Kanada,BoC-Zinsentscheid,,2.75%,2.50%,high
 2026-12-09,16:30,USA,Rohoellagerbestaende (EIA),,,,medium
 2026-12-09,20:00,USA,Fed-Zinsentscheid (Obergrenze),,4.25%,4.00%,high
-2026-12-10,,Japan,Erzeugerpreise m/m,,,0.7%,low
-2026-12-10,,Japan,Erzeugerpreise y/y,,,7.1%,medium
+2026-12-10,,Japan,Erzeugerpreise m/m,,0.3%,0.7%,low
+2026-12-10,,Japan,Erzeugerpreise y/y,,7.1%,7.1%,medium
 2026-12-10,08:00,Eurozone,Deutschland CPI y/y (final),,,2.6%,medium
 2026-12-10,09:30,Schweiz,SNB-Zinsentscheid,,0.00%,0.00%,high
 2026-12-10,14:30,USA,CPI m/m,,0.0%,0.4%,high
@@ -529,6 +530,7 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-11,,USA,US-Haushaltsfrist (Shutdown bei fehlender Finanzierung),,,,high
 2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),,0.1%,,high
 2026-12-11,08:45,Eurozone,Frankreich CPI y/y (final),,,,low
+2026-12-14,,Japan,BoJ Tankan Grossindustrie,,,,medium
 2026-12-15,08:00,Großbritannien,Arbeitslosenquote,,,,medium
 2026-12-15,08:00,Großbritannien,Durchschnittslöhne 3m/y,,,,medium
 2026-12-15,14:30,USA,PPI m/m,,,,medium
