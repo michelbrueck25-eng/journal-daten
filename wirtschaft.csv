@@ -531,11 +531,11 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-10,08:00,Eurozone,Deutschland HVPI y/y (final),2.7%,,,low
 2026-12-10,08:00,Eurozone,Deutschland Kernrate y/y,2.2%,,2.1%,medium
 2026-12-10,09:30,Schweiz,SNB-Zinsentscheid,0.00%,0.00%,0.00%,high
-2026-12-10,14:30,USA,CPI m/m,,-0.1%,0.4%,high
-2026-12-10,14:30,USA,CPI y/y,,3.7%,3.7%,high
-2026-12-10,14:30,USA,Kern-CPI m/m,,0.2%,0.3%,high
-2026-12-10,14:30,USA,Kern-CPI y/y,,2.9%,2.6%,high
-2026-12-10,14:30,USA,Erstanträge auf Arbeitslosenhilfe,,,,medium
+2026-12-10,14:30,USA,CPI m/m,-0.1%,-0.1%,0.4%,high
+2026-12-10,14:30,USA,CPI y/y,3.7%,3.7%,3.7%,high
+2026-12-10,14:30,USA,Kern-CPI m/m,0.2%,0.2%,0.3%,high
+2026-12-10,14:30,USA,Kern-CPI y/y,2.9%,2.9%,2.6%,high
+2026-12-10,14:30,USA,Erstanträge auf Arbeitslosenhilfe,193K,192K,181K,medium
 2026-12-10,18:00,USA,WASDE-Bericht,,,,low
 2026-12-11,,USA,US-Haushaltsfrist (Shutdown bei fehlender Finanzierung),,,,high
 2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),,0.1%,,high
