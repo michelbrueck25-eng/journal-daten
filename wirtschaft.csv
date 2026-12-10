@@ -536,6 +536,7 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-10,14:30,USA,Kern-CPI m/m,0.2%,0.2%,0.3%,high
 2026-12-10,14:30,USA,Kern-CPI y/y,2.9%,2.9%,2.6%,high
 2026-12-10,14:30,USA,Erstanträge auf Arbeitslosenhilfe,193K,192K,181K,medium
+2026-12-10,16:30,USA,Erdgaslagerbestaende (EIA),-23 Bcf,-29 Bcf,,medium
 2026-12-10,18:00,USA,WASDE-Bericht,,,,low
 2026-12-11,,USA,US-Haushaltsfrist (Shutdown bei fehlender Finanzierung),,,,high
 2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),,0.1%,,high
@@ -553,3 +554,5 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-18,05:00,Japan,BoJ-Zinsentscheid,,1.50%,1.25%,high
 2026-12-23,14:30,USA,BIP q/q (3. Schätzung Q3),,,4.3%,medium
 2026-12-23,14:30,USA,Kern-PCE y/y,,,3.3%,high
+2027-01-08,14:30,USA,Non-Farm Payrolls,,,-6K,high
+2027-01-08,14:30,USA,Arbeitslosenquote,,,4.0%,high
