@@ -568,3 +568,29 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-23,14:30,USA,Kern-PCE y/y,,,3.3%,high
 2027-01-08,14:30,USA,Non-Farm Payrolls,,,-6K,high
 2027-01-08,14:30,USA,Arbeitslosenquote,,,4.0%,high
+2026-12-15,03:00,China,Industrieproduktion y/y,,,,medium
+2026-12-15,03:00,China,Einzelhandelsumsätze y/y,,,,medium
+2026-12-15,,Eurozone,Deutschland ZEW-Konjunkturerwartungen,,,,medium
+2026-12-15,,Eurozone,Industrieproduktion m/m,,,,low
+2026-12-15,,USA,Empire State Index,,,,low
+2026-12-15,,USA,Fed-Reden Bowman und Williams,,,,medium
+2026-12-15,17:30,Kanada,BoC-Rede Macklem,,,,medium
+2026-12-16,09:30,Eurozone,Deutschland Industrie-PMI (vorläufig),,,,medium
+2026-12-16,09:30,Eurozone,Deutschland Dienstleistungs-PMI (vorläufig),,,,medium
+2026-12-16,10:00,Eurozone,Composite-PMI (vorläufig),,,,medium
+2026-12-16,10:30,Großbritannien,Composite-PMI (vorläufig),,,,medium
+2026-12-16,15:45,USA,Composite-PMI (vorläufig),,,,medium
+2026-12-16,22:45,Neuseeland,BIP q/q (Q3),,,,medium
+2026-12-16,,Japan,Handelsbilanz,,,,low
+2026-12-16,,USA,Fed-Rede Bowman,,,,low
+2026-12-17,01:30,Australien,Beschäftigungsänderung,,,,high
+2026-12-17,01:30,Australien,Arbeitslosenquote,,,,high
+2026-12-17,,Eurozone,CPI y/y (final),,,,low
+2026-12-17,,Eurozone,Deutschland Ifo-Geschäftsklima,,,,medium
+2026-12-17,,USA,Philly-Fed-Index,,,,medium
+2026-12-17,,USA,Erstanträge auf Arbeitslosenhilfe,,,,medium
+2026-12-17,,Großbritannien,BoE-Rede Mann,,,,low
+2026-12-18,08:00,Großbritannien,Einzelhandelsumsätze m/m,,,,medium
+2026-12-18,,Japan,CPI y/y (November),,,,medium
+2026-12-18,,USA,Uni Michigan Verbrauchervertrauen (vorläufig),,,,medium
+2026-12-18,,Eurozone,Deutschland GfK-Konsumklima,,,,low
