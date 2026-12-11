@@ -540,7 +540,9 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-10,16:30,USA,Erdgaslagerbestaende (EIA),-23 Bcf,-29 Bcf,,medium
 2026-12-10,18:00,USA,WASDE-Bericht,,,,low
 2026-12-11,,USA,US-Haushaltsfrist (Shutdown bei fehlender Finanzierung),,,,high
-2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),,0.2%,0.2%,high
+2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),0.0%,0.1%,0.2%,high
+2026-12-11,08:00,Großbritannien,Industrieproduktion m/m,0.3%,,,medium
+2026-12-11,08:00,Großbritannien,Verarbeitendes Gewerbe m/m,-0.4%,,,low
 2026-12-11,08:45,Eurozone,Frankreich CPI y/y (final),,,,low
 2026-12-11,15:40,USA,Fed-Reden Goolsbee und Barkin,,,,medium
 2026-12-14,,Japan,BoJ Tankan Grossindustrie,,22.0,24,medium
