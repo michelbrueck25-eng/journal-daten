@@ -539,7 +539,7 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-10,14:30,USA,Fortlaufende Arbeitslosenhilfeantraege,1.661M,,,low
 2026-12-10,16:30,USA,Erdgaslagerbestaende (EIA),-23 Bcf,-29 Bcf,,medium
 2026-12-10,18:00,USA,WASDE-Bericht,,,,low
-2026-12-11,,USA,US-Haushaltsfrist (Shutdown bei fehlender Finanzierung),,,,high
+2026-12-11,,USA,US-Haushaltsfrist (Shutdown bei fehlender Finanzierung),abgewendet,,,high
 2026-12-11,08:00,Großbritannien,BIP m/m (Oktober),0.0%,0.1%,0.2%,high
 2026-12-11,08:00,Großbritannien,Industrieproduktion m/m,0.3%,,,medium
 2026-12-11,08:00,Großbritannien,Verarbeitendes Gewerbe m/m,-0.4%,,,low
@@ -594,3 +594,4 @@ date,time,country,title,actual,forecast,previous,impact
 2026-12-18,,Japan,CPI y/y (November),,,,medium
 2026-12-18,,USA,Uni Michigan Verbrauchervertrauen (vorläufig),,,,medium
 2026-12-18,,Eurozone,Deutschland GfK-Konsumklima,,,,low
+2026-12-14,,Eurozone,Frankreich Beratung etwaiger Misstrauensantraege,,,,medium
